@@ -1,1 +1,4 @@
-* [Home](https://github.com/mrmin123/kancolle-auto/wiki)
+* [Wiki Home](/mrmin123/kancolle-auto/wiki)
+* Setup
+  * [Installation](/mrmin123/kancolle-auto/wiki/Installation)
+* [Changelog](/mrmin123/kancolle-auto/wiki/Changelog)

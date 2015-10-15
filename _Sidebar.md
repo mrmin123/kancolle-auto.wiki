@@ -1,0 +1,1 @@
+* [Home](https://github.com/mrmin123/kancolle-auto/wiki)

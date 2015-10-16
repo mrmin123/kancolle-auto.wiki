@@ -1,5 +1,11 @@
 **kancolle-auto** is an expedition + combat automation tool. It was originally a fork of [these](https://github.com/amylase/kancolle-auto) [other](https://github.com/Yukariin/kancolle-auto) [projects/forks](https://github.com/kevin01523/kancolle-auto), but has since outgrown on them in scope and function. Some ideas were inspired by [another similiar tool](https://github.com/tantinevincent/Onegai-ooyodosan).
 
+>**WARNINGS/DISCLAIMERS**
+
+> Automation is against the rules, and I make no guarantees that you will not be caught and penalized using kancolle-auto! Be smart about it! Don't spam expeditions and sorties nonstop 24/7! Try to mimic a human as much as possible with your use of this tool!
+
+> If you let kancolle-auto sortie you might lose ships! I haven't lost one in weeks and I'm fairly confident in the fleet damage status checking, but I make no guarantees! Also, if you let kancolle-auto use buckets, make sure you can spare them!
+
 ## Features
 * Ability to enable just the Expedition module, just the Combat module, or both
 * **Expedition module** &mdash; automatic expeditions

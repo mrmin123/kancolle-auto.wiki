@@ -1,26 +1,30 @@
 **kancolle-auto** is an expedition + combat automation tool. It was originally a fork of [these](https://github.com/amylase/kancolle-auto) [other](https://github.com/Yukariin/kancolle-auto) [projects/forks](https://github.com/kevin01523/kancolle-auto), but has since outgrown on them in scope and function. Some ideas were inspired by [another similiar tool](https://github.com/tantinevincent/Onegai-ooyodosan).
 
 ## Features
-* Expedition module (automatic expeditions)
-    * Determines how much time is remaining for expeditions sent out before script start
-    * Identifies which expedition fleet has come back (see Setup Requirements)
-    * Handles already-returned or immediately returning expeditions on cold start
-* Combat module (automatic sorties and repairs)
-    * Allows for user to specify the map, number of nodes, formation for each node, and whether or not to engage in night battle for each node
-    * Allows for user-specified damage threshold - will not sortie and instead repair any ship at or below this threshold
-    * Allows for user-specified repair length threshold - will use bucket if repair timer is above this threshold
-    * Automatic node decisions are NOT supported (although it's entirely possible for the user to choose the desired node even while the script is running)
-    * Module can be turned off
-* Separate `config.ini` that contains all user variables for easier configuration
-* Random variations added to certain actions to hopefully make the tool more difficult to detect
-    * Uses random menu items to refresh Home screen
-    * Wait/sleep timers are pseudo-random
-* Console timer indicates when next automated-action will occur - the user can interact with Kancolle during this time (set Quests, do Development/Construction, re-organize fleet, etc)
-    * When script starts up again, it can navigate back to the Home screen and continue its automated actions as long as the game is not mid-Sortie
-* Improved error catching and handling
+* Ability to enable just the Expedition module, just the Combat module, or both
+* **Expedition module** &mdash; automatic expeditions
+  * Supports expeditions 1 ~ 32 and 35 ~ 40
+  * Supports cold starts
+    * If an expedition fleet has already come back on script start, kancolle-auto will resolve it
+    * If an expedition was sent out prior to script start, kancolle-auto will determine how much time is remaining in the expedition
+  * Ability to identify which expedition fleet has come back (please see the [Setup kancolle](mrmin123/kancolle-auto/wiki/Setup-kancolle) page)
+* **Combat module** &mdash; automatic sorties and repairs
+  * Supports automatic sortie to all maps up to 6-1, including Extra Operations
+    * **Note:** kancolle-auto cannot automatically choose a node on forking nodes, but can continue as normal if the user intervenes by choosing one
+  * Allows for user to specify the number of combat nodes, formation for each node, and whether or not to engage in night battle for each node
+  * Allows for user to specify damage thresholds for both retreat and repair &mdash; kancolle-auto will automatically retreat if a ship is at or below damage threshold, and automatically repair ships if they are at or below the damage threshold
+  * Allows for user-specified repair length limit &mdash; kancolle-auto will use a bucket to repair the ship if its repair time is above this limit
+  * Allows for user to specify whether or not fatigue/morale should be checked before sortieing &mdash; kancolle-auto can wait for ship fatigue/morale to recover before sortieing
+  * Allows for user to specify whether or not to sortie when port is full &mdash; kancolle-auto can wait for ship slots to open up before sortieing; useful for farming specific drops
+* Catbomb recovery &mdash; if a catbomb is encountered and a compatible browser/viewer is being used, kancolle-auto can refresh kancolle to start its automated actions again
+* Separate `config.ini` file that contains all user variables for easier configuration and backup of configurations
+* Random variations to hopefully make the tool more difficult to detect
+  * Uses random menu items to refresh Home screen
+  * All wait/sleep timers are pseudo-random
+* If using sikuli-script, the console will display feedback and timers to indicate when the next automated action will occur. The user can interact with kancolle during this time to set quests, do development/construction/modernization, re-organize fleets, and more
 
 ## Compatibility
-All browsers/viewers are compatible as long as all of the Kancolle game window is visible at 100% scale.
+All browsers/viewers are compatible as long as the entirety of the Kancolle game window is visible at 100% scale.
 
 The following browsers/viewers have catbomb-recovery support:
 * All browsers with F5 as a valid refresh shortcut

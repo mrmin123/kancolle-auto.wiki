@@ -1,14 +1,12 @@
 ## Dependencies
 
-You need the following at a minimum:
+You need the following installed:
 
 * Python 2.7.x
 * Sikuli 1.0.x (not 1.1.x!) with options 2 and 5
 * Java JRE 8
 
-You may need to install separate programs depending on your environment (covered in next section).
-
-This tool was developed and tested on Windows and Ubuntu, and on Chrome with the KC3 plugin.
+You may need to install additional programs depending on your environment. Necessary steps are detailed in the section below.
 
 ## Installation
 ### Windows

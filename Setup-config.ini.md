@@ -2,7 +2,7 @@ The script will load `config.ini` in the main `kancolle-auto` folder for your us
 
 The config file is split up into three sections: General, Expedition, and Combat.
 
-### General
+## General
 **Program** &mdash; The program/window name of your Kancolle container. Make this string match the name of your Kancolle window as close as possible. If you're playing within a browser, the browser name should suffice, unless you have multiple windows of the same browser window open. If you're using another Viewer program, input its name.
 
 * *Examples: `Google Chrome`, `Firefox`, `KanColleViewer`, `KanColleTool Viewer`, `Electronic Observer`, etc*
@@ -11,7 +11,7 @@ The config file is split up into three sections: General, Expedition, and Combat
 
 * *Valid values: `Browser`, `KC3`, `KCV`, `KCT`, `EO`, `None`*
 
-### Expeditions
+## Expeditions
 **Enabled** &mdash; Define whether or not you want kancolle-tool to automatically run expeditions.
 
 * *Valid values: `True` to enable automatic expeditions, `False` to disable*
@@ -20,7 +20,7 @@ The config file is split up into three sections: General, Expedition, and Combat
 
 * *Supported expeditions: `1` ~ `32`, `35` ~ `40`*
 
-### Combat
+## Combat
 **Enabled** &mdash; Define whether or not you want kancolle-tool to automatically run sorties with your main fleet.
 
 * *Valid values: `True` to enable automatic sortieing, `False` to disable*

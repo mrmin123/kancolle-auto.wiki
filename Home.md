@@ -25,6 +25,7 @@
 * Catbomb recovery &mdash; if a catbomb is encountered and a compatible browser/viewer is being used, kancolle-auto can refresh kancolle to start its automated actions again
 * Separate `config.ini` file that contains all user variables for easier configuration and backup of configurations
 * Random variations to hopefully make the tool more difficult to detect
+  * Random mouse click locations on all buttons
   * Uses random menu items to refresh Home screen
   * All wait/sleep timers are pseudo-random
 * If using sikuli-script, the console will display feedback and timers to indicate when the next automated action will occur. The user can interact with kancolle during this time to set quests, do development/construction/modernization, re-organize fleets, and more
@@ -36,5 +37,5 @@ The following browsers/viewers have catbomb-recovery support:
 * All browsers with F5 as a valid refresh shortcut
 * [KC3Kai](https://github.com/KC3Kai/KC3Kai) on Google Chrome/Chromium
 * KanColleViewer
-* [KanColleTool](https://github.com/KanColleTool/KanColleTool/)
+* [KanColleTool](https://github.com/KanColleTool/KanColleTool/) v0.9.5+ (via 'Get API Link' menu option)
 * [Electronic Observer](https://github.com/andanteyk/ElectronicObserver) ([English ver.](https://github.com/RyuuKitsune/ElectronicObserver))

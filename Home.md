@@ -7,7 +7,6 @@
 > If you let kancolle-auto sortie you might lose ships! I haven't lost one in weeks and I'm fairly confident in the fleet damage status checking, but I make no guarantees! Also, if you let kancolle-auto use buckets, make sure you can spare them!
 
 ## Features
-* Ability to enable just the Expedition module, just the Combat module, or both
 * **Expedition module** &mdash; automatic expeditions
   * Supports expeditions 1 ~ 32 and 35 ~ 40
   * Supports cold starts
@@ -22,12 +21,13 @@
   * Allows for user-specified repair length limit &mdash; kancolle-auto will use a bucket to repair the ship if its repair time is above this limit
   * Allows for user to specify whether or not fatigue/morale should be checked before sortieing &mdash; kancolle-auto can wait for ship fatigue/morale to recover before sortieing
   * Allows for user to specify whether or not to sortie when port is full &mdash; kancolle-auto can wait for ship slots to open up before sortieing; useful for farming specific drops
-* Catbomb recovery &mdash; if a catbomb is encountered and a compatible browser/viewer is being used, kancolle-auto can refresh kancolle to start its automated actions again
-* Separate `config.ini` file that contains all user variables for easier configuration and backup of configurations
-* Random variations to hopefully make the tool more difficult to detect
+* Ability to enable just the Expedition module, just the Combat module, or both
+* **Catbomb recovery** &mdash; if a catbomb is encountered and a compatible browser/viewer is being used, kancolle-auto can refresh kancolle to start its automated actions again
+* **Random variations** to hopefully make the tool more difficult to detect
   * Random mouse click locations on all buttons
   * Uses random menu items to refresh Home screen
   * All wait/sleep timers are pseudo-random
+* Separate `config.ini` file that contains all user variables for easier configuration and backup of configurations
 * If using sikuli-script, the console will display feedback and timers to indicate when the next automated action will occur. The user can interact with kancolle during this time to set quests, do development/construction/modernization, re-organize fleets, and more
 
 ## Compatibility

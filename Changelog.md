@@ -1,3 +1,7 @@
+#### 2015-10-26
+* Implement expanded click area for `compass.png`, `next.png`, and `next_alt.png` (expansion of bot-detection evasion features; see discussion in [#52](https://github.com/mrmin123/kancolle-auto/issues/52))
+* Other minor improvements and bugfixes
+
 #### 2015-10-25
 * Implement random walk through menus (expansion of bot-detection evasion features; see discussion in [#52](https://github.com/mrmin123/kancolle-auto/issues/52))
 * Refactor expedition module so expedition-only related commands lives only in `expedition.py`

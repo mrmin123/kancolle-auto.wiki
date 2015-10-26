@@ -11,6 +11,14 @@ The config file is split up into three sections: General, Expedition, and Combat
 
 * *Valid values: `Browser`, `KC3`, `KCV`, `KCT`, `EO`, `None`*
 
+**Paranoia** &mdash; One of the anti-bot-detection methods incorporated into kancolle-auto is a random walk through menus. This setting allows you to specify the upper bound of sidesteps the random walk can take before reaching its final destination. Set to 0 if you think the random walk is unnecessary and want to disable it entirely.
+
+* *Valid values: any integer above `0`*
+
+**SleepModifier** &mdash; If you're encountering frequent `FindFailed` errors it may be due to the sleep/wait timers not being optimized for your KanColle experience. Increasing this value will increase the length of all sleep/wait timers in the game, which may help reduce the frequency of such crashes.
+
+* *Valid values: any integer above `0`*
+
 ## Expeditions
 **Enabled** &mdash; Define whether or not you want kancolle-tool to automatically run expeditions.
 

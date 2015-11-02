@@ -1,3 +1,8 @@
+#### 2015-10-27
+* Implement expanded click area for `expedition_finish.png`
+* Revise combat_panel images
+* Expand OCR
+
 #### 2015-10-26
 * Implement expanded click area for `compass.png`, `next.png`, and `next_alt.png` (expansion of bot-detection evasion features; see discussion in [#52](https://github.com/mrmin123/kancolle-auto/issues/52))
 * Revise combat_panel images to account for above change

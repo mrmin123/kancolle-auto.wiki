@@ -6,4 +6,12 @@ Possible reasons for the transient crashes:
 * Sikuli sometimes can't outright find/match portions of the screen properly. The script might fail as a result.
 * I tried to make the sleeps and delays as flexible as possible, but if Kancolle takes too long in certain screen transitions due to slow internet connections/unresponsive Kancolle servers/etc. the script might fail as a result.
 
-If you suspect that your crashes are caused by any of the above, try adjusting the pattern matching parameters (`similar(#)` or `exact()`) or the `sleep(#)` lengths.
+If you suspect that your crashes are caused by any of the above, try increasing the `SleepModifier` parameter in `config.ini` to `1` or `2`.
+
+---
+
+If you are getting an error similar to this on Windows:
+```
+[error] LookupError ( unknown encoding 'ms932' )
+```
+Run the command `chcp 437` in the command prompt before running kancolle-auto.

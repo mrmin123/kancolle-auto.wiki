@@ -10,8 +10,8 @@ If you suspect that your crashes are caused by any of the above, try increasing 
 
 ---
 
-If you are getting an error similar to this on Windows:
+If you are getting an error similar to this on Windows
 ```
 [error] LookupError ( unknown encoding 'ms932' )
 ```
-Run the command `chcp 437` in the command prompt before running kancolle-auto.
+try running the command `chcp 437` in the command prompt before running kancolle-auto.

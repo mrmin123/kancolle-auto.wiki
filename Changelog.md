@@ -1,4 +1,10 @@
 #### 2015-10-27
+* Make `check_timer` more crash-resistant
+* Skip OCR check when set to always use buckets on repair
+* Expand OCR
+* Other minor improvements and bugfixes
+
+#### 2015-10-27
 * Implement expanded click area for `expedition_finish.png`
 * Revise combat_panel images
 * Expand OCR

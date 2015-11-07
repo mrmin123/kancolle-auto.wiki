@@ -5,7 +5,7 @@ The config file is split up into three sections: General, Expedition, and Combat
 ## General
 **Program** &mdash; The program/window name of your Kancolle container. Make this string match the name of your Kancolle window as close as possible. If you're playing within a browser, the browser name should suffice, unless you have multiple windows of the same browser window open. If you're using another Viewer program, input its name.
 
-* *Examples: `Google Chrome`, `Firefox`, `KanColleViewer`, `KanColleTool Viewer`, `Electronic Observer`, etc*
+* *Examples: `Google Chrome`, `Firefox`, `KanColleViewer!`, `KanColleTool Viewer`, `Electronic Observer`, etc*
 
 **RecoveryMethod** &mdash; kancolle-auto will attempt to automatically refresh your Kancolle container if you encounter a catbomb. Five refresh methods are currently supported, and you should specify which method to be used depending on the viewer you use. *Browser* for all webbrowsers that uses F5 as a refresh page hotkey, *KC3* for KC3Kai on Google Chrome, *KCV* for KanColleViewer, *KCT* for KanColleTool, and *EO* for Electronic Observer. Please use *None* if you're not using any of these browsers, or program your own in.
 

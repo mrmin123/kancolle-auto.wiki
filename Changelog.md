@@ -1,3 +1,10 @@
+#### 2015-11-06
+* Expand repair functionality
+  * Read timers on ships already under repairs
+  * Continue repair process if fleet is still damages and a repair dock opens up
+* Optimize actions on script start
+* Other minor improvements and bugfixes
+
 #### 2015-10-27
 * Make `check_timer` more crash-resistant
 * Skip OCR check when set to always use buckets on repair

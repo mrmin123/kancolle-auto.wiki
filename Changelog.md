@@ -1,3 +1,7 @@
+#### 2015-11-08
+* Incorporate destination checks to `rnavigation`
+* Other minor changes
+
 #### 2015-11-06
 * Expand repair functionality
   * Read timers on ships already under repairs

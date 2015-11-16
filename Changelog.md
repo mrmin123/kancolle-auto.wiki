@@ -1,4 +1,8 @@
-#### 2015-11-08
+#### 2015-11-15
+* Implement quests module (automated quests)
+* Other minor improvements and bugfixes
+
+#### 2015-11-08 ([r1](https://github.com/mrmin123/kancolle-auto/releases/tag/r1))
 * Incorporate destination checks to `rnavigation`
 * Other minor changes
 

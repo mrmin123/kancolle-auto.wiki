@@ -22,6 +22,9 @@
   * Allows for user to specify whether or not fatigue/morale should be checked before sortieing &mdash; kancolle-auto can wait for ship fatigue/morale to recover before sortieing
   * Allows for user to specify whether or not to sortie when port is full &mdash; kancolle-auto can wait for ship slots to open up before sortieing; useful for farming specific drops
 * Ability to enable just the Expedition module, just the Combat module, or both
+* **Quests module** &mdash; automatic quests
+  * Rudimentary implementation with support for quests bd1, bd2, bd3, bd5, bw1, bw3, bw4, c2, c3, c4, c8, d2, d3, d4, d9, d11, e3, e4
+  * Module resets and rechecks quests at 5AM JST (daily quest reset time)
 * **Catbomb recovery** &mdash; if a catbomb is encountered and a compatible browser/viewer is being used, kancolle-auto can refresh kancolle to start its automated actions again
 * **Random variations** to hopefully make the tool more difficult to detect
   * Random mouse click locations on all buttons

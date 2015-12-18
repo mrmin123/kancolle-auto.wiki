@@ -1,3 +1,8 @@
+#### 2015-12-17
+* Rudimentary implementation of PvP module (automated PvP)
+* Rudimentary implementation of schedule sleep (kancolle-auto automatically pauses/sleeps at specified time for specified length of time)
+* Expand and bugfixes on quests module
+
 #### 2015-11-15
 * Implement quests module (automated quests)
 * Other minor improvements and bugfixes

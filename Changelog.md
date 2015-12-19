@@ -1,3 +1,8 @@
+#### 2015-12-19
+* Revise images used for PvP
+* Incorporate Enabled config option for Quests
+* Bugfixes to Quests module
+
 #### 2015-12-17
 * Rudimentary implementation of PvP module (automated PvP)
 * Rudimentary implementation of schedule sleep (kancolle-auto automatically pauses/sleeps at specified time for specified length of time)

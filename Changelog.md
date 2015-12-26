@@ -1,3 +1,11 @@
+#### 2015-12-26
+* Bugfix on PvP expanded click areas
+
+#### 2015-12-23
+* Implement expanded click areas for quests and PvP screens
+* Shorten timers on hard-coded expedition timers
+* Implement ability to turn off Quests module via config
+
 #### 2015-12-19
 * Revise images used for PvP
 * Incorporate Enabled config option for Quests

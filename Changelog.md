@@ -1,3 +1,12 @@
+#### 2016-01-04
+* Implement random mouse rest locations (thanks to @minh6a)
+* Implement config option to modify script cycle timer
+* Implement force recheck of expected fleets
+* Minor changes to Quests module
+* Tweak expanded click areas
+* Fix bug that caused repeated checks for PvP
+* Other minor bugfixes
+
 #### 2015-12-26
 * Bugfix on PvP expanded click areas
 

@@ -1,3 +1,8 @@
+#### 2016-01-09
+* Revise quest images
+* Bugfixes to Quest module
+* Revise builtin-expedition timers
+
 #### 2016-01-04
 * Implement random mouse rest locations (thanks to @minh6a)
 * Implement config option to modify script cycle timer

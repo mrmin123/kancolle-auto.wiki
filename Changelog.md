@@ -1,4 +1,4 @@
-#### 2016-01-09
+#### 2016-01-09 ([release r2](https://github.com/mrmin123/kancolle-auto/releases/tag/r2))
 * Revise quest images
 * Bugfixes to Quest module
 * Revise builtin-expedition timers
@@ -35,7 +35,7 @@
 * Implement quests module (automated quests)
 * Other minor improvements and bugfixes
 
-#### 2015-11-08 ([r1](https://github.com/mrmin123/kancolle-auto/releases/tag/r1))
+#### 2015-11-08 ([release r1](https://github.com/mrmin123/kancolle-auto/releases/tag/r1))
 * Incorporate destination checks to `rnavigation`
 * Other minor changes
 

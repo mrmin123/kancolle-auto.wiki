@@ -1,3 +1,6 @@
+#### 2016-01-18
+* Fix KC3 recovery method
+
 #### 2016-01-09 ([release r2](https://github.com/mrmin123/kancolle-auto/releases/tag/r2))
 * Revise quest images
 * Bugfixes to Quest module

@@ -1,3 +1,6 @@
+#### 2016-01-22
+* Implement fleet composition switcher for when both PvP and Combat are enabled
+
 #### 2016-01-18 ([release r2.1](https://github.com/mrmin123/kancolle-auto/releases/tag/r2.1))
 * Fix KC3 recovery method
 

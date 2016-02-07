@@ -1,3 +1,7 @@
+#### 2016-02-06
+* Implement submarine switching capability for Combat module - if enabled, kancolle-auto will switch out submarines being repaired to continue sorties
+* Change `RepairTimeLimit` setting in `config.ini` to format `HHMM` from `HH` for more granular setting of the repair time limit
+
 #### 2016-01-22
 * Implement fleet composition switcher for when both PvP and Combat are enabled
 * Update retreat images in Combat module

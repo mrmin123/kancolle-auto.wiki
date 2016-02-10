@@ -1,3 +1,6 @@
+#### 2016-02-09
+* Improve quest identification in Quests module
+
 #### 2016-02-06
 * Implement submarine switching capability for Combat module - if enabled, kancolle-auto will switch out submarines being repaired to continue sorties
 * Change `RepairTimeLimit` setting in `config.ini` to format `HHMM` from `HH` for more granular setting of the repair time limit

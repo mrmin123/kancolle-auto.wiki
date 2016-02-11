@@ -1,3 +1,10 @@
+#### 2016-02-11
+* Improve speed and performance of kancolle-auto overall by reducing number of image matching kancolle-auto has to do
+  * Revamped random click - `rclick` function has been removed and replaced with `pattern_generator`, which can reduce the number of image matching actions by up to 50%, while retaining random click locations
+  * Optimized use of `findAll` - code that is dependent on `findAll` no longer requires redundant image matching
+* Expeditions received during PvP are not forgotten anymore and are properly re-dispatched
+* Taigei is no longer a valid submarine replacement for the `switch_sub` method
+
 #### 2016-02-09
 * Improve quest identification in Quests module
 

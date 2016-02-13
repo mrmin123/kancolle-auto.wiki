@@ -1,3 +1,9 @@
+#### 2016-02-12
+* Bugfixes on `pattern_generator` and other speed improvement changes
+* Optimized Quest module
+* Added quest filtering system - quest selection and deselection based on PvP or Sortie quests
+* Re-generated quest images
+
 #### 2016-02-11
 * Improve speed and performance of kancolle-auto overall by reducing number of image matching kancolle-auto has to do
   * Revamped random click - `rclick` function has been removed and replaced with `pattern_generator`, which can reduce the number of image matching actions by up to 50%, while retaining random click locations

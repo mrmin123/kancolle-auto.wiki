@@ -1,3 +1,11 @@
+#### 2016-02-16
+* Expand support for sortieing to Event maps
+* Implement node select ability
+* Revise the Combat module's pre-combat loop
+
+#### 2016-02-15
+* Add basic support for sortieing to Event maps
+
 #### 2016-02-12
 * Bugfixes on `pattern_generator` and other speed improvement changes
 * Optimized Quest module

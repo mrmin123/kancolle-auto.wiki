@@ -1,3 +1,9 @@
+#### 2016-02-18
+* Add Combined Fleet support
+* Add support for FCF (automatically retreats via FCF if only one ship is critically damaged)
+* Bugfix in Combat module where sortieing to non-Event maps were bugged
+* Bugfix in Quests module
+
 #### 2016-02-16
 * Expand support for sortieing to Event maps
 * Implement node select ability

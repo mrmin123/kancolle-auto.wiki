@@ -25,3 +25,23 @@ You may need to install additional programs depending on your environment. Neces
 4. Modify `config.ini` to fit your needs
 5. Open KanColle in your favorite program (default: Chrome) and go to the Home screen
 6. Run kancolle_auto from the terminal: `java -jar <path_to_sikuli/sikuli-script.jar -r <path_to_kancolle_auto>/kancolle_auto.sikuli`
+
+###Tips and Tricks
+1. You can create a batch/bash file to launch kancolle_auto at ease
+    * For Windows: 
+`@ECHO off
+java -jar <path_to_sikuli>/sikuli-script.jar -r <path_to_kancolle_auto>\kancolle_auto.sikuli`
+
+       Save the file as <filename>.bat on your favorite space (I prefer desktop/KCV folder for easy access)
+
+    * For Linux:
+`#!/bin/bash
+java -jar <path_to_sikuli>/sikuli-script.jar -r <path_to_kancolle_auto>\kancolle_auto.sikuli`
+
+       Save the file as <filename>.sh on your favorite space
+
+       Open terminal and open the bash file location, run: `chmod u+x <filename>.sh` (allow to double-click and execute the script)
+
+2. In case of kancolle_auto consistently crash, you can run the script with the debug option `-d 2` to find the error:
+ 
+   `java -jar <path_to_sikuli>/sikuli-script.jar -r <path_to_kancolle_auto>\kancolle_auto.sikuli`

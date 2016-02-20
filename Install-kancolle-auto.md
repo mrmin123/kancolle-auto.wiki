@@ -42,6 +42,4 @@ java -jar <path_to_sikuli>/sikuli-script.jar -r <path_to_kancolle_auto>\kancolle
 
        Open terminal and open the bash file location, run: `chmod u+x <filename>.sh` (allow to double-click and execute the script)
 
-2. In case of kancolle_auto consistently crash, you can run the script with the debug option `-d 2` to find the error:
- 
-   `java -jar <path_to_sikuli>/sikuli-script.jar -r <path_to_kancolle_auto>\kancolle_auto.sikuli`
+2. In case of kancolle_auto consistently crash, you can run the script with the debug option `-d 2` to find the error: `java -jar <path_to_sikuli>/sikuli-script.jar -r <path_to_kancolle_auto>\kancolle_auto.sikuli`

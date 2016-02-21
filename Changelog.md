@@ -1,4 +1,4 @@
-#### 2016-02-20
+#### 2016-02-20 ([release r3](https://github.com/mrmin123/kancolle-auto/releases/tag/r3))
 * Finalize Combined Fleet support
 * Finalize Event support
 * Revise Expeditions module and the way it tracks expeditions

@@ -20,12 +20,18 @@ The config file is split up into five sections: General, ScheduleSleep, Expediti
 * *Valid values: any integer above `0`*
 
 ## ScheduledSleep
-** Enabled** &mdash; Define whether or not you want kancolle-auto to sleep (not play the game) for a set period of time at a set time. It is highly recommended that you enable and use this feature, as an excessive number of expeditions has been known to cause frequent catbombs.
+**Enabled** &mdash; Define whether or not you want kancolle-auto to sleep (not play the game) for a set period of time at a set time. It is highly recommended that you enable and use this feature, as an excessive number of expeditions has been known to cause frequent catbombs.
 
 * *Valid values: `True` to enable schedule sleep, `False` to disable*
 
-** 
+**StartTime1**, **StartTime2** &mdash; Define a 30 minutes time window for when Schedule Sleep should start, in military time.
 
+* *Example: StartTime1 of `0030` and StartTime2 of `0100` means that Schedule Sleep will begin sometime between 12:30AM and 1AM.
+* *Valid values: `0000` and `2359`
+
+**SleepLength** &mdash; Roughly how long Schedule Sleep should last, in hours (decimals are OK). Anywhere beween 0 to 10 minutes are added randomly to the actual timer.
+
+* *Example: `3.5` means that kancolle-auto will sleep for a period of time between 3 hours and 30 minutes and 3 hours and 40 minutes
 
 ## Expeditions
 **Enabled** &mdash; Define whether or not you want kancolle-auto to automatically run expeditions.

@@ -1,3 +1,11 @@
+#### 2016-02-20
+* Finalize Combined Fleet support
+* Finalize Event support
+* Revise Expeditions module and the way it tracks expeditions
+* Improvements to `rejigger_mouse`
+* Updated README, config, and wiki
+* Other minor bugfixes and improvements
+
 #### 2016-02-18
 * Add Combined Fleet support
 * Add support for FCF (automatically retreats via FCF if only one ship is critically damaged)

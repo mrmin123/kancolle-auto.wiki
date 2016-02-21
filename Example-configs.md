@@ -85,17 +85,21 @@ Fleet4: 38
 
 PvP enabled, using fleet composition 1 (if Combat module is also enabled, and a different fleet composition is assigned to it).
 
+```
 [PvP]
 Enabled: True
 FleetComp: 1
+```
 
 #### Example 2
 
 PvP enabled, fleet composition switcher disabled (will use whatever is in fleet 1 at the time).
 
+```
 [PvP]
 Enabled: True
 FleetComp: 0
+```
 
 ## Combat
 
@@ -174,16 +178,20 @@ PortCheck = True
 
 Quests enabled, generic list of quests enabled, check quests every 3 sorties/expeditions
 
+```
 [Quests]
 Enabled: True
 Quests: bd1, bd2, bd3, bd4, bd5, bd6, bd8, bw1, bw2, bw3, bw4, bw5, c2, c3, c4, c8, d2, d3, d4, d9, d11, e3, e4
 CheckSchedule: 3
+```
 
 #### Example 2
 
 Quests enabled, hunting only submarines on map 1-5, check quests after every sortie/expedition
 
+```
 [Quests]
 Enabled: True
 Quests: bd1, bd2, bd3, bd5, bd6, bw1, bw3, bw4, bw10, c2, c3, c4, c8, d2, d3, d4, d9, d11, e3, e4
 CheckSchedule: 1
+```

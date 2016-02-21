@@ -44,7 +44,7 @@ You may need to install additional programs depending on your environment. Neces
 
     * For Linux (method 2): You can create an alias for the command in your `.bashrc` file or its equivalent like so:
         ```
-        alias kancolle-auto java -jar <path_to_sikuli>/sikuli-script.jar -r <path_to_kancolle_auto>/kancolle_auto.sikuli
+        alias kancolle-auto='java -jar <path_to_sikuli>/sikuli-script.jar -r <path_to_kancolle_auto>/kancolle_auto.sikuli'
         ```
         Just run the alias `kancolle-auto` from any terminal window (works best if the above paths are absolute paths) to run!
 

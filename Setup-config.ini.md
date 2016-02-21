@@ -1,6 +1,6 @@
 The script will load `config.ini` in the main `kancolle-auto` folder for your user settings. This allows you to quickly switch between configs by renaming them and cycling them back in as `config.ini` and restarting the kancolle-auto.
 
-The config file is split up into five sections: General, ScheduleSleep, Expedition, Combat, and Quests.
+The config file is split up into six sections: General, ScheduleSleep, Expedition, PvP, Combat, and Quests.
 
 ## General
 **Program** &mdash; The program/window name of your Kancolle container. Make this string match the name of your Kancolle window as close as possible. If you're playing within a browser, the browser name should suffice, unless you have multiple windows of the same browser window open. If you're using another Viewer program, input its name.
@@ -11,63 +11,97 @@ The config file is split up into five sections: General, ScheduleSleep, Expediti
 
 * *Valid values: `Browser`, `KC3`, `KCV`, `KCT`, `EO`, `None`*
 
-**Paranoia** &mdash; One of the anti-bot-detection methods incorporated into kancolle-auto is a random walk through menus. This setting allows you to specify the upper bound of sidesteps the random walk can take before reaching its final destination. Set to 0 if you think the random walk is unnecessary and want to disable it entirely (not recommended).
+**JSTOffset** &mdash; Define your machine's timezone's difference to JST in full hours. Relevant only if you're enabling the PvP and/or Quests modules, as these reset relative to JST time.
 
-* *Valid values: any integer `0` and above*
+* *Valid values: any integer, in hours*
+
+**SleepCycle** &mdash; Defines how often kancolle-auto should wait between running its loop, specified in full seconds. A lower value will make kancolle-auto be very snappy in response to timers ending, while a higher value will give it more time before acting on the timers.
+
+* *Valid values: any integer, in seconds*
+
+**Paranoia** &mdash; One of the anti-bot-detection methods incorporated into kancolle-auto is a random walk through menus. This setting allows you to define the upper bound of sidesteps the random walk can take before reaching its final destination. Set to 0 if you think the random walk is unnecessary and want to disable it entirely (not recommended).
+
+* *Valid values: any integer including `0` and above*
+
+**SleepModifier** &mdash; If you have a slow computer/internet connection, you may encounter frequent crashes as it takes your game longer than expected to load screens and graphics in the game client. If you encounter this, raise this value by whole seconds (integer only) to increase the length of all sleep timers in kancolle-auto, giving your game client more time to load pages and assets.
+
+* *Valid values: any integer above `0`, in seconds
 
 **SleepModifier** &mdash; If you're encountering frequent `FindFailed` errors it may be due to the sleep/wait timers not being optimized for your KanColle experience. Increasing this value will increase the length of all sleep/wait timers in the game, which may help reduce the frequency of such crashes.
 
-* *Valid values: any integer above `0`*
+* *Valid values: any integer including `0` and above*
 
 ## ScheduledSleep
 **Enabled** &mdash; Define whether or not you want kancolle-auto to sleep (not play the game) for a set period of time at a set time. It is highly recommended that you enable and use this feature, as an excessive number of expeditions has been known to cause frequent catbombs.
 
-* *Valid values: `True` to enable schedule sleep, `False` to disable*
+* *Valid values: `True` to enable scheduled sleep, `False` to disable*
 
 **StartTime1**, **StartTime2** &mdash; Define a 30 minutes time window for when Schedule Sleep should start, in military time.
 
-* *Example: StartTime1 of `0030` and StartTime2 of `0100` means that Schedule Sleep will begin sometime between 12:30AM and 1AM.
 * *Valid values: `0000` and `2359`
+* *Example: StartTime1 of `0030` and StartTime2 of `0100` means that Schedule Sleep will begin sometime between 12:30AM and 1AM.
 
-**SleepLength** &mdash; Roughly how long Schedule Sleep should last, in hours (decimals are OK). Anywhere beween 0 to 10 minutes are added randomly to the actual timer.
+**SleepLength** &mdash; Define roughly how long Schedule Sleep should last, in hours (decimals are OK). Anywhere beween 0 to 10 minutes are added randomly to the actual timer.
 
 * *Example: `3.5` means that kancolle-auto will sleep for a period of time between 3 hours and 30 minutes and 3 hours and 40 minutes
 
 ## Expeditions
 **Enabled** &mdash; Define whether or not you want kancolle-auto to automatically run expeditions.
 
-* *Valid values: `True` to enable automatic expeditions, `False` to disable*
+* *Valid values: `True` to automate expeditions, `False` to disable*
 
 **Fleet2**, **Fleet3**, **Fleet4** &mdash; Define which expedition a fleet should go to.
 
 * *Supported expeditions: `1` ~ `32`, `35` ~ `40`*
 
+## PvP
+**Enabled** &mdash; Define whether or not you want kancolle-auto to automatically run PvP sorties with your main fleet. Please note that kancolle-auto will select the line-ahead formation for every PvP, regardless of enemy fleet composition.
+
+* *Valid values: `True` to automate PvP sorties, `False` to disable*
+
+**FleetComp** &mdash; Define which saved fleet composition to use for PvP, with the first saved fleet being `1`. Please note that this field is only relevant if both PvP and Combat modules are enabled and both have different FleetComps assigned to them. To disable the fleet composition switching feature, set both FleetComp values to the same value or either one to 0.
+
+* *Valid values: `1` ~ `5`
+
 ## Combat
 **Enabled** &mdash; Define whether or not you want kancolle-auto to automatically run sorties with your main fleet.
 
-* *Valid values: `True` to enable automatic sortieing, `False` to disable*
+* *Valid values: `True` to automate sorties, `False` to disable*
 
-**Area** &mdash; Define which world you want to sortie to. For example, if you want to sortie to 1-5, the Area would be '1'. kancolle-auto currently supports all sorties up to 6-1, including Extra Operations, but **does not support choice/decision nodes!*
+**FleetComp** &mdash; Define which saved fleet composition to use for sorties, with the first saved fleet being `1`. Please note that this field is only relevant if both PvP and Combat modules are enabled and both have different FleetComps assigned to them. To disable the fleet composition switching feature, set both FleetComp values to the same value or either one to 0.
 
-* *Valid values: `1` ~ `6`*
+* *Valid values: `1` ~ `5`
 
-**Subarea** &mdash; Define which map you want to sortie to. For example, if you want to sortie to 1-5, the Subarea would be '5'. kancolle-auto currently supports all sorties up to 6-1, including Extra Operations, but **does not support choice/decision nodes!*
+**Area** &mdash; Define which world you want to sortie to. For example, if you want to sortie to 1-5, the Area would be '1'. kancolle-auto currently supports all sorties up to 6-1, including Extra Operations, as well as Events.
 
-* *Valid values: `1` ~ `6`*
+* *Valid values: `1` ~ `6` for normal maps, `E` for Events*
+
+**Subarea** &mdash; Define which map you want to sortie to. For example, if you want to sortie to 1-5, the Subarea would be '5'. kancolle-auto currently supports all sorties up to 6-1, including Extra Operations. For Events, this value must be in the form of `#-#`, where the first `#` is the nth screen the map you would like to sortie is, and the second `#` is the nth entry the map you would like to sortie to is on that screen. So if the Event has 3 maps, 2 on the first screen and a 3rd on the second screen, you would enter `1-1`, `1-2, or `2-1` for each map you would like to sortie to.
+
+* *Valid values: `1` ~ `6` for normal maps, `#-#` for Events (see above)*
+
+**CombinedFleet** &mdash; Define whether or not the map you are sortieing to is a Combined Fleet map. You must set this value accordingly if the map you are sortieing to is a Combined Fleet map, otherwise kancolle-auto will crash. Setting this to `True` will disable expeditions of fleet 2, as well as the PvP module, regardless of what you have set in the config file.
+
+* *Valid values: `True` to enable CombinedFleet mode for the Combat module, `False` to disable*
 
 **Nodes** &mdash; Define how many combat nodes you want to run (resource/treasure/hazard nodes do not count as a node to kancolle-auto). You can set this to any number, and it might be wise to set it to something higher than the actual number of nodes you will run to be certain that you'll run through the entire map.
 
 * *Examples: `1` if you're running 3-2-A (1st node only), `3` or above if you're running 2-3 (Orel Cruising; all nodes)*
 
-**Formations** &mdash; Define which formation to use at each combat node, separate by commas. If you specify less formations than the number of **Nodes**, kancolle-auto will automatically use `line_ahead` for the remaining nodes.
+**NodeSelects** &mdash; Define any node selections you would like kancolle-auto to perform on the map you are sortieing to. The values should be the name of the image of the node you are trying to select. The image should be a 70px by 70px uncompressed `png` image put in the `combat.sikuli` folder. A pair of example images have been included at the moment, both for the 2016 Winter event: `_node_E-2-I` is for map E-2 node I, while `_node_E-3-K` is for map E-3 node K. Please generate your own node images based on these guidelines, and feel free to create a pull request/issue ticket with the images if you'd like to share them.
 
-* *Valid values: `line_ahead`, `double_line`, `diamond`, `echelon`, `line_abreast`*
+* *Valid values: name of image of node in `combat.sikuli` folder; multiple values can be comma-separated*
+
+**Formations** &mdash; Define which formation to use at each combat node, separate by commas. If you specify less formations than the number of **Nodes**, kancolle-auto will automatically use `line_ahead` for the remaining nodes. For Combined Fleet sorties, all nodes' formations must be defined.
+
+* *Valid values: `line_ahead`, `double_line`, `diamond`, `echelon`, `line_abreast`; multiple values can be comma-separated*
+* *Valid values (Combined Fleet): `combinedfleet_1`, `combinedfleet_2`, `combinedfleet_3`, `combinedfleet_4`; multiple values can be comma-separated*
 * *Examples: `line_ahead` if you're running 3-2-A (1st node only), 'line_abreast, line_abreast, line_abreast, line_abreast` if you're running 1-5 (all submarine nodes)*
 
 **NightBattles** &mdash; Define whether or not to engage in night battle at each combat node, separated by commas. If you specify less values than the number of **Nodes**, kancolle-auto will automatically use `True` for the remaining nodes.
 
-* *Valid values: `True` to engage in night battle, `False` to decline night battle*
-* *Examples: `False` if you're running 3-2-A, `False,True,True,True,True` or just `False` if you're running 2-3 (Orel Cruising; night battle at everything but 1st node)*
+* *Valid values: `True` to engage in night battle, `False` to decline night battle; multiple values can be comma-separated*
+* *Examples: `False` if you're running 3-2-A, `False, True, True, True, True` or just `False` if you're running 2-3 (Orel Cruising; night battle at everything but 1st node)*
 
 **RetreatLimit** &mdash; Define how much your ships can be damaged before you retreat from the sortie. kancolle-auto will automatically retreat from sortie if one or more ships are at or below this threshold.
 
@@ -77,14 +111,33 @@ The config file is split up into five sections: General, ScheduleSleep, Expediti
 
 * *Valid values: `0` for light damage, `1` for moderate damage, `2` for critical damage*
 
-**RepairTimeLimit** &mdash; Define the upper limit (in full hours) of the repair timer before kancolle-auto uses a bucket to repair the ship.
+**RepairTimeLimit** &mdash; Define the upper limit (in HHMM format) of the repair timer before kancolle-auto uses a bucket to repair the ship.
 
-* *Examples: `0` if you want all repairs to use a bucket (useful if all ships are high leveled), `1` if you want buckets to be used if the repair timer is longer than 1 hour, `999` if you never want buckets to be used*
+* *Examples: `0` if you want all repairs to use a bucket (useful if all ships are high leveled), `0030` if you want buckets to be used if the repair timer is longer than 30 minutes, `0200` if you want buckets to be used if the repair timer is longer than 2 hours, `9900` if you never want buckets to be used*
+
+**SubmarineSwitch** &mdash; Define whether or not you want kancolle-auto to switch out any submarines in your fleet after repairs. If a submarine switch is successful, and your fleet is ready to sortie again, sortie will occur again immediately as long as other requirements are met (fatigue/morale, port check). This feature is useful for maps where submarines are the only ships being sortied (Orel), or if submarines are used to tank hits (3-2-A).
+
+* *Valid values: `True` to enable SubmarineSwitch, `False` to disable*
 
 **CheckFatigue** &mdash; Define whether or not kancolle-auto should check fatigue/morale of your ships before sortieing. If your ships are moderately fatigued (orange sadface) kancolle-auto will wait 12 minutes before attempting to sortie again. If your ships are heavily fatigued (red sadface) kancolle-auto will wait 24 minutes before attempting to sortie again. If disabled, kancolle-auto will disregard fleet morale when sortieing.
 
 * *Valid values: `True` to enable morale/fatigue checking, `False` to disable*
 
-**PortCheck** &mdash; Define whether or not kancolle-auto should do a basic check your port (ship count) for vacancies before sortieing. Useful if you're trying to farm for a specific drop. If enabled and your port becomes full, kancolle-auto will not sortie and wait 15 minutes, allowing you to modernize/scrap to make room, before attempting to sortie again. **Note:** kancolle-auto only knows that your port is full when you are completely maxed out! If you have a vacancy of 1 ship, it will still sortie, even if the number of potential drops is greater than 1!
+**PortCheck** &mdash; Define whether or not kancolle-auto should do a basic check your port (ship count) for vacancies before sortieing. Useful if you're trying to farm for a specific drop. If enabled and your port becomes full, kancolle-auto will not sortie and wait 15 minutes, allowing you to modernize/scrap to make room, before attempting to sortie again. Port Checks are automatically done if you are sortieing to an event map. **Note:** kancolle-auto only knows that your port is full when you are completely maxed out! If you have a vacancy of 1 ship, it will still sortie, even if the number of potential drops is greater than 1!
 
 * *Valid values: `True` to enable port checking, `False` to disable*
+
+## Quests
+
+**Enabled** &mdash; Define whether or not you want kancolle-auto to automatically check and complete quests.
+
+* *Valid values: `True` to automate quests, `False` to disable*
+
+**Quests** &mdash; Define a list of quests you would like kancolle-auto to check. Please see the list of valid values below to see which quests are supported. Please refer to the [Wikia Quest page](http://kancolle.wikia.com/wiki/Quests) to see which quest ID is which.
+
+* *Valid values: `bd1`, `bd2`, `bd3`, `bd4`, `bd5`, `bd6`, `bd7`, `bd8`, `bw1`, `bw2`, `bw3`, `bw4`, `bw5`, `bw6`, `bw7`, `bw10`, `c2`, `c3`, `c4`, `c8`, `d2`, `d3`, `d4`, `d9`, `d11`; multiple values can be comma-separated*
+* *Example: `bd1, bd2, bd3, bd4, bd5, bd6, bd8, bw1, bw2, bw3, bw4, bw5, c2, c3, c4, c8, d2, d3, d4, d9, d11, e3, e4` is the default value, which is a list of the most generic quests*
+
+**CheckSchedule** &mdash; Define how often you want kancolle-auto to check the Quests page. Setting this to `1` will cause kancolle-auto to check quests after every sortie or expedition. Certain quests will make kancolle-do this already. Quests are checked after every PvP sortie.
+
+* *Valid values: any integer above `1`*

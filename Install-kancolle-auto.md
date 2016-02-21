@@ -17,7 +17,7 @@ You may need to install additional programs depending on your environment. Neces
 4. Open KanColle in your favorite program (default: Chrome) and go to the Home screen
 5. Run kancolle_auto from the command prompt: `java -jar <path_to_sikuli>\sikuli-script.jar -r <path_to_kancolle_auto>\kancolle_auto.sikuli`
 
-### Ubuntu
+### Linux (Ubuntu/Debian-based)
 1. Install Python, Java JRE 8, and Sikuli (options 2, 5) as needed
 2. Install additional packages: `apt-get install wmctrl xdotool tesseract-ocr`
     * Make sure that you have the `tessdata` folder in the `/usr/local/share/` directory. For example, if tesseract-ocr installed to `/usr/share/`, move it over to the correct directory using the command `sudo cp -rpf /usr/share/tesseract-ocr/tessdata /usr/local/share/tessdata`
@@ -26,20 +26,26 @@ You may need to install additional programs depending on your environment. Neces
 5. Open KanColle in your favorite program (default: Chrome) and go to the Home screen
 6. Run kancolle_auto from the terminal: `java -jar <path_to_sikuli/sikuli-script.jar -r <path_to_kancolle_auto>/kancolle_auto.sikuli`
 
-###Tips and Tricks
-1. You can create a batch/bash file to launch kancolle_auto at ease
+### Tips and Tricks
+1. You can create a batch/bash file to launch kancolle_auto with ease
     * For Windows: 
-`@ECHO off
-java -jar <path_to_sikuli>/sikuli-script.jar -r <path_to_kancolle_auto>\kancolle_auto.sikuli`
+        ```
+        @ECHO off
+        java -jar <path_to_sikuli>\sikuli-script.jar -r <path_to_kancolle_auto>\kancolle_auto.sikuli
+        ```
+        Save the file as <filename>.bat in your favorite space (I prefer desktop/KCV folder for easy access).
 
-       Save the file as <filename>.bat on your favorite space (I prefer desktop/KCV folder for easy access)
+    * For Linux (method 1):
+        ```
+        #!/bin/bash
+        java -jar <path_to_sikuli>/sikuli-script.jar -r <path_to_kancolle_auto>/kancolle_auto.sikuli
+        ```
+        Save the file as <filename>.sh in your favorite space. Open terminal, open the bash file location, and run: `chmod u+x <filename>.sh` (allows for double-click and execution of the script).
 
-    * For Linux:
-`#!/bin/bash
-java -jar <path_to_sikuli>/sikuli-script.jar -r <path_to_kancolle_auto>\kancolle_auto.sikuli`
+    * For Linux (method 2): You can create an alias for the command in your `.bashrc` file or its equivalent like so:
+        ```
+        alias kancolle-auto java -jar <path_to_sikuli>/sikuli-script.jar -r <path_to_kancolle_auto>/kancolle_auto.sikuli
+        ```
+        Just run the alias `kancolle-auto` from any terminal window (works best if the above paths are absolute paths) to run!
 
-       Save the file as <filename>.sh on your favorite space
-
-       Open terminal and open the bash file location, run: `chmod u+x <filename>.sh` (allow to double-click and execute the script)
-
-2. In case of kancolle_auto consistently crash, you can run the script with the debug option `-d 2` to find the error: `java -jar <path_to_sikuli>/sikuli-script.jar -r <path_to_kancolle_auto>\kancolle_auto.sikuli`
+2. If kancolle_auto consistently crashes, please run the script with the debug option `-d 2` to help find the error: `java -jar <path_to_sikuli>/sikuli-script.jar -r <path_to_kancolle_auto>\kancolle_auto.sikuli -d 2`. This more-detailed log also helps with debugging when opening a new issue.

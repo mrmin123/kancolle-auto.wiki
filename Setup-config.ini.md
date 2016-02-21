@@ -1,6 +1,6 @@
 The script will load `config.ini` in the main `kancolle-auto` folder for your user settings. This allows you to quickly switch between configs by renaming them and cycling them back in as `config.ini` and restarting the kancolle-auto.
 
-The config file is split up into three sections: General, Expedition, and Combat.
+The config file is split up into five sections: General, ScheduleSleep, Expedition, Combat, and Quests.
 
 ## General
 **Program** &mdash; The program/window name of your Kancolle container. Make this string match the name of your Kancolle window as close as possible. If you're playing within a browser, the browser name should suffice, unless you have multiple windows of the same browser window open. If you're using another Viewer program, input its name.
@@ -11,16 +11,24 @@ The config file is split up into three sections: General, Expedition, and Combat
 
 * *Valid values: `Browser`, `KC3`, `KCV`, `KCT`, `EO`, `None`*
 
-**Paranoia** &mdash; One of the anti-bot-detection methods incorporated into kancolle-auto is a random walk through menus. This setting allows you to specify the upper bound of sidesteps the random walk can take before reaching its final destination. Set to 0 if you think the random walk is unnecessary and want to disable it entirely.
+**Paranoia** &mdash; One of the anti-bot-detection methods incorporated into kancolle-auto is a random walk through menus. This setting allows you to specify the upper bound of sidesteps the random walk can take before reaching its final destination. Set to 0 if you think the random walk is unnecessary and want to disable it entirely (not recommended).
 
-* *Valid values: any integer above `0`*
+* *Valid values: any integer `0` and above*
 
 **SleepModifier** &mdash; If you're encountering frequent `FindFailed` errors it may be due to the sleep/wait timers not being optimized for your KanColle experience. Increasing this value will increase the length of all sleep/wait timers in the game, which may help reduce the frequency of such crashes.
 
 * *Valid values: any integer above `0`*
 
+## ScheduledSleep
+** Enabled** &mdash; Define whether or not you want kancolle-auto to sleep (not play the game) for a set period of time at a set time. It is highly recommended that you enable and use this feature, as an excessive number of expeditions has been known to cause frequent catbombs.
+
+* *Valid values: `True` to enable schedule sleep, `False` to disable*
+
+** 
+
+
 ## Expeditions
-**Enabled** &mdash; Define whether or not you want kancolle-tool to automatically run expeditions.
+**Enabled** &mdash; Define whether or not you want kancolle-auto to automatically run expeditions.
 
 * *Valid values: `True` to enable automatic expeditions, `False` to disable*
 
@@ -29,7 +37,7 @@ The config file is split up into three sections: General, Expedition, and Combat
 * *Supported expeditions: `1` ~ `32`, `35` ~ `40`*
 
 ## Combat
-**Enabled** &mdash; Define whether or not you want kancolle-tool to automatically run sorties with your main fleet.
+**Enabled** &mdash; Define whether or not you want kancolle-auto to automatically run sorties with your main fleet.
 
 * *Valid values: `True` to enable automatic sortieing, `False` to disable*
 

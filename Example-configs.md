@@ -36,8 +36,7 @@ Scheduled Sleep enabled, starting sometime between 12:30AM and 1AM, for around 3
 ```
 [ScheduledSleep]
 Enabled = True
-StartTime1 = 0030
-StartTime2 = 0100
+StartTime = 0030
 SleepLength = 3.5
 ```
 
@@ -48,8 +47,7 @@ Scheduled Sleep enabled, starting sometime between 4AM and 4:30AM, for around 5 
 ```
 [ScheduledSleep]
 Enabled = True
-StartTime1 = 0400
-StartTime2 = 0430
+StartTime = 0400
 SleepLength = 5
 ```
 

@@ -36,10 +36,10 @@ The config file is split up into six sections: General, ScheduleSleep, Expeditio
 
 * *Valid values: `True` to enable scheduled sleep, `False` to disable*
 
-**StartTime1**, **StartTime2** &mdash; Define a 30 minutes time window for when Schedule Sleep should start, in military time.
+**StartTime** &mdash; Define around when Schedule Sleep should start, in military time. The Schedule Sleep will start sometime in a 30 minute window after the specified time.
 
-* *Valid values: `0000` and `2359`
-* *Example: StartTime1 of `0030` and StartTime2 of `0100` means that Schedule Sleep will begin sometime between 12:30AM and 1AM.
+* *Valid values: value between `0000` and `2359`
+* *Example: StartTime of `0030` means that Schedule Sleep will begin sometime between 12:30AM and 1AM.
 
 **SleepLength** &mdash; Define roughly how long Schedule Sleep should last, in hours (decimals are OK). Anywhere beween 0 to 10 minutes are added randomly to the actual timer.
 

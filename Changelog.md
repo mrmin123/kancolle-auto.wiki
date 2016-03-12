@@ -1,3 +1,15 @@
+#### 2016-03-12
+* Improved performance of image matching by specifying specific search regions for many commonly-used images, as well as specifying the global search region to the Kantai Collection game, not the viewer/browser window
+* Sped up certain actions by incorporating `sleep_fast()` (0.2 - 0.5ms sleep) and tightening up or removing other `sleep()`s
+* Changes to how Schedule Sleep and PvP timers are set
+* Fix submarine switcher not sorting immediately after successful submarine switch
+* Fix issues with cold starting expeditions
+* Incorporate more informative next action timer message at end of main loop
+* Numerous changes to main kancolle_auto loop
+* Add ISSUE_TEMPLATE
+* Minor changes to navigation
+* Few other bugfixes
+
 #### 2016-02-20 ([release r3](https://github.com/mrmin123/kancolle-auto/releases/tag/r3))
 * Finalize Combined Fleet support
 * Finalize Event support

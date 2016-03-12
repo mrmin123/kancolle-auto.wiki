@@ -149,7 +149,70 @@ CheckFatigue = True
 PortCheck = True
 ```
 
-#### Example 3 (Event: 2016 Winter E-3 Boss HP bar farm)
+#### Example 3 (1-5 Monthly)
+
+```
+[Combat]
+Enabled: True
+FleetComp: 2
+Area: 1
+Subarea: 5
+CombinedFleet: False
+Nodes: 4
+NodeSelects:
+Formations: line_abreast, line_abreast, line_abreast, line_abreast
+NightBattles: False, False, False, False
+RetreatLimit: 2
+RepairLimit: 1
+RepairTimeLimit: 0
+SubmarineSwitch: False
+CheckFatigue = True
+PortCheck = False
+```
+
+#### Example 4 (2-5 Monthly - North route)
+
+```
+[Combat]
+Enabled: True
+FleetComp: 2
+Area: 2
+Subarea: 5
+CombinedFleet: False
+Nodes: 3
+NodeSelects:
+Formations: line_ahead, line_ahead, line_ahead
+NightBattles: False, False, True
+RetreatLimit: 2
+RepairLimit: 1
+RepairTimeLimit: 0
+SubmarineSwitch: False
+CheckFatigue = True
+PortCheck = True
+```
+
+#### Example 5 (3-5 Monthly - North route)
+
+```
+[Combat]
+Enabled: True
+FleetComp: 2
+Area: 3
+Subarea: 5
+CombinedFleet: False
+Nodes: 4
+NodeSelects:
+Formations: line_ahead, line_ahead, line_ahead, line_ahead
+NightBattles: False, False, False, True
+RetreatLimit: 2
+RepairLimit: 1
+RepairTimeLimit: 0
+SubmarineSwitch: False
+CheckFatigue = True
+PortCheck = True
+```
+
+#### Example 6 (Event: 2016 Winter E-3 Boss HP bar farm)
 
 Combat enabled, fleet comp value does not matter when using Combined Fleet, sortieing to E-3 with a combined fleet, four nodes (line ahead, anti air, line ahead, line ahead formations), select node K when needed using the [included image to match](https://github.com/mrmin123/kancolle-auto/blob/master/kancolle_auto.sikuli/combat.sikuli/_node_E-3-K.png), night battle on last 2 nodes, retreat at critical damage, repair all light damage and above, bucket all repairs, don't switch submarines (no submarines in fleet), check fatigue/morale, check port to not lose any potential drops.
 

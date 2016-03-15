@@ -127,6 +127,10 @@ The config file is split up into six sections: General, ScheduleSleep, Expeditio
 
 * *Valid values: `True` to enable port checking, `False` to disable*
 
+**MedalStop** &mdash; Define whether or not kancolle-auto should stop sortieing once a [medal](https://github.com/mrmin123/kancolle-auto/blob/master/kancolle_auto.sikuli/combat.sikuli/medal.png) has been obtained. This is only relevant for the monthly EOs, excluding 1-6, as they are the only maps that reward a medal on the post-sortie screen. Setting this to `True` on maps that do not award medals will no impact, other than slightly slow down the checks on the post-combat screen.
+
+* *Valid values: `True` to enable stopping on medal award, `False` to disable*
+
 ## Quests
 
 **Enabled** &mdash; Define whether or not you want kancolle-auto to automatically check and complete quests.

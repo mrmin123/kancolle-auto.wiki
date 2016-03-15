@@ -1,5 +1,5 @@
 #### 2016-03-14
-* Implement `MedalStop` into combat module - stops automatic sorties once a medal has been obtained (for automating monthly medal grinding)
+* Implement `MedalStop` into Combat module - stops automatic sorties once a medal has been obtained (for automating monthly medal grinding)
 * Fix Quests module
   * Better tracking of number of active quests
   * Fix ability to switch quests from PvP to Sortie quests

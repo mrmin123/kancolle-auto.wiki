@@ -1,3 +1,12 @@
+#### 2016-03-14
+* Implement `MedalStop` into combat module - stops automatic sorties once a medal has been obtained (for automating monthly medal grinding)
+* Fix Quests module
+  * Better tracking of number of active quests
+  * Fix ability to switch quests from PvP to Sortie quests
+* Optimize expeditions module
+* Move 2016-Winter assets, add node selection images for map 4-5
+* Other minor bugfixes
+
 #### 2016-03-12
 * Improved performance of image matching by specifying specific search regions for many commonly-used images, as well as specifying the global search region to the Kantai Collection game, not the viewer/browser window
 * Sped up certain actions by incorporating `sleep_fast()` (0.2 - 0.5ms sleep) and tightening up or removing other `sleep()`s

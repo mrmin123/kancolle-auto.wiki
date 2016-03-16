@@ -1,3 +1,6 @@
+#### 2016-03-16
+* Bugfix to Combat module where SubmarineSwitch would not work if the submarines had low morale
+
 #### 2016-03-14
 * Implement `MedalStop` into Combat module - stops automatic sorties once a medal has been obtained (for automating monthly medal grinding)
 * Fix Quests module

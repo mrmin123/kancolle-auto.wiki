@@ -1,3 +1,6 @@
+#### 2016-03-21
+* Bugfix to Quests module where quests not started due to the queue being full would be tracked incorrectly
+
 #### 2016-03-16
 * Bugfix to Combat module where SubmarineSwitch would not work if the submarines had low morale
 

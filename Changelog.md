@@ -1,6 +1,7 @@
 #### 2016-04-03
 * Update config defaults and readme
 * Force homescreen refresh before combat sortieing to update ships under repair
+* Add expanded click areas for fleet flags and ship selection in repair screen
 
 #### 2016-03-21
 * Bugfix to Quests module where quests not started due to the queue being full would be tracked incorrectly

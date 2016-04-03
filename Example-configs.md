@@ -16,7 +16,7 @@ SleepModifier = 0
 
 ### Example 2
 
-Playing with Electronic Observer, in the PST timezone, with a more responsive kancolle-auto, next to no sidesteps, and global sleep times increased by a second
+Playing with Electronic Observer, in the PST timezone, with a more responsive kancolle-auto, 0 to 1 sidesteps, and global sleep times increased by a second
 ```
 [General]
 Program: Electronic Observer

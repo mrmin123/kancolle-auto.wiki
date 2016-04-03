@@ -122,6 +122,7 @@ RepairTimeLimit: 0030
 SubmarineSwitch: True
 CheckFatigue = True
 PortCheck = False
+MedalStop = False
 ```
 
 #### Example 2 (3-2-A grind)
@@ -145,6 +146,7 @@ RepairTimeLimit: 0100
 SubmarineSwitch: True
 CheckFatigue = True
 PortCheck = True
+MedalStop = False
 ```
 
 #### Example 3 (1-5 Monthly)
@@ -166,6 +168,7 @@ RepairTimeLimit: 0
 SubmarineSwitch: False
 CheckFatigue = True
 PortCheck = False
+MedalStop = True
 ```
 
 #### Example 4 (2-5 Monthly - North route)
@@ -187,6 +190,7 @@ RepairTimeLimit: 0
 SubmarineSwitch: False
 CheckFatigue = True
 PortCheck = True
+MedalStop = True
 ```
 
 #### Example 5 (3-5 Monthly - North route)
@@ -208,6 +212,7 @@ RepairTimeLimit: 0
 SubmarineSwitch: False
 CheckFatigue = True
 PortCheck = True
+MedalStop = True
 ```
 
 #### Example 6 (Event: 2016 Winter E-3 Boss HP bar farm)
@@ -231,6 +236,7 @@ RepairTimeLimit: 0
 SubmarineSwitch: False
 CheckFatigue = True
 PortCheck = True
+MedalStop = False
 ```
 
 ## Quests

@@ -1,3 +1,10 @@
+#### 2016-05-05
+* Add panel images for 2016 Spring event (no page switch arrows yet)
+* Tighten up expand areas in repair module to hopefully avoid crashes
+* Revise certain mouse rejigger areas so that mouse does not rest on certain buttons
+* Bugfix to submarine switcher
+* Revise `display_timers` text
+
 #### 2016-04-03
 * Update config defaults and readme
 * Force homescreen refresh before combat sortieing to update ships under repair

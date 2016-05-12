@@ -1,3 +1,10 @@
+#### 2016-05-11
+* Add/revise images for 2016 Spring event (page switch arrows are in)
+* Revise resupply to better support failed switches due to damage ship smoke
+* Add home refresh before sortieing to refresh ships under repair
+* Add support for multiple rewards/unlocks after sorties
+* Bugfix to PvP module
+
 #### 2016-05-05
 * Add panel images for 2016 Spring event (no page switch arrows yet)
 * Tighten up expand areas in repair module to hopefully avoid crashes

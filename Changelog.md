@@ -1,3 +1,9 @@
+#### 2016-05-13
+* Add node D and F images for 2016 Spring E-7
+* Implement formation input validation in config loader
+* Fix automatic formation fill for combined fleets
+* Tweak `rnavigation()`
+
 #### 2016-05-11
 * Add/revise images for 2016 Spring event (page switch arrows are in)
 * Revise resupply to better support failed switches due to damage ship smoke

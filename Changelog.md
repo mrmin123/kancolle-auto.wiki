@@ -1,3 +1,8 @@
+#### 2016-05-21 ([release r4](https://github.com/mrmin123/kancolle-auto/releases/tag/r4))
+* Implement global regions for each formation
+* Fix formation input validator in config loader
+* Workaround to `wait_and_click()`
+
 #### 2016-05-13
 * Add node D and F images for 2016 Spring E-7
 * Implement formation input validation in config loader

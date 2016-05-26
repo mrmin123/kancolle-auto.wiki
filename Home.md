@@ -1,10 +1,20 @@
 **kancolle-auto** is a robust Kantai Collection automation tool.
 
+***
+
 >**WARNINGS/DISCLAIMERS**
 
 > Automation is against the rules, and I make no guarantees that you will not be caught and penalized using kancolle-auto! Be smart about it! Don't spam expeditions and sorties nonstop 24/7! Try to mimic a human as much as possible with your use of this tool!
 
 > If you let kancolle-auto sortie you might lose ships! I have not lost one in months and I'm fairly confident in the fleet damage status checking, but I make no guarantees! Also, if you let kancolle-auto use buckets, make sure you can spare them!
+
+***
+
+>**NOTE**
+
+> kancolle-auto is **not** designed to be the **fastest** bot. It is designed to be **robust** and **highly customizable**. kancolle-auto is meant to free up your time, energy, and attention, not to net you the most resources or XP in the shortest time possible. It can automate almost every major feature in the game, including combat, and it can run for days on end with minimal to no user intervention.
+
+***
 
 ## Features
 * **Expedition module** &mdash; automate expeditions

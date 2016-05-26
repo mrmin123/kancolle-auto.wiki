@@ -1,4 +1,4 @@
-> ####Table of Contents<br />
+> ####Table of Contents
 > * [General section](/mrmin123/kancolle-auto/wiki/Example-configs#general)
 > * [ScheduledSleep section](/mrmin123/kancolle-auto/wiki/Example-configs#scheduledsleep)
 > * [Expeditions section](/mrmin123/kancolle-auto/wiki/Example-configs#expeditions)
@@ -226,30 +226,6 @@ SubmarineSwitch: False
 CheckFatigue = True
 PortCheck = True
 MedalStop = True
-```
-
-#### Example 6 (Event: 2016 Winter E-3 Boss HP bar farm)
-
-Combat enabled, fleet comp value does not matter when using Combined Fleet, sortieing to E-3 with a combined fleet, four nodes (line ahead, anti air, line ahead, line ahead formations), select node K when needed using the [included image to match](https://github.com/mrmin123/kancolle-auto/blob/master/kancolle_auto.sikuli/combat.sikuli/_node_E-3-K.png), night battle on last 2 nodes, retreat at critical damage, repair all light damage and above, bucket all repairs, don't switch submarines (no submarines in fleet), check fatigue/morale, check port to not lose any potential drops.
-
-```
-[Combat]
-Enabled: True
-FleetComp: 2
-Area: E
-Subarea: 2-1
-CombinedFleet: True
-Nodes: 4
-NodeSelects: _node_E-3-K
-Formations: combinedfleet_4, combinedfleet_3, combinedfleet_4, combinedfl
-NightBattles: False, False, True, True
-RetreatLimit: 2
-RepairLimit: 0
-RepairTimeLimit: 0
-SubmarineSwitch: False
-CheckFatigue = True
-PortCheck = True
-MedalStop = False
 ```
 
 ## Quests

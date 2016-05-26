@@ -42,7 +42,7 @@ Subarea: 2-1
 CombinedFleet: True
 Nodes: 4
 NodeSelects: _node_E-3-K
-Formations: combinedfleet_4, combinedfleet_3, combinedfleet_4, combinedfl
+Formations: combinedfleet_4, combinedfleet_3, combinedfleet_4, combinedfleet_4
 NightBattles: False, False, True, True
 RetreatLimit: 2
 RepairLimit: 0

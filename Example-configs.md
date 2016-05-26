@@ -1,4 +1,4 @@
-> ####Table of Contents
+> ##### Table of Contents
 > * [General section](/mrmin123/kancolle-auto/wiki/Example-configs#general)
 > * [ScheduledSleep section](/mrmin123/kancolle-auto/wiki/Example-configs#scheduledsleep)
 > * [Expeditions section](/mrmin123/kancolle-auto/wiki/Example-configs#expeditions)

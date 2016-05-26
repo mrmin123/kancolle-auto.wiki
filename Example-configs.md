@@ -1,3 +1,16 @@
+> ####Table of Contents<br />
+> * [General section](/mrmin123/kancolle-auto/wiki/Example-configs#general)
+> * [ScheduledSleep section](/mrmin123/kancolle-auto/wiki/Example-configs#scheduledsleep)
+> * [Expeditions section](/mrmin123/kancolle-auto/wiki/Example-configs#expeditions)
+> * [PvP section](/mrmin123/kancolle-auto/wiki/Example-configs#pvp)
+> * [Combat section](/mrmin123/kancolle-auto/wiki/Example-configs#combat)
+>    * [2-3 Orel Cruise](/mrmin123/kancolle-auto/wiki/Example-configs#example-1-orel-cruising)
+>    * [3-2-A grind](/mrmin123/kancolle-auto/wiki/Example-configs#example-2-3-2-a-grind)
+>    * [1-5 Monthly](/mrmin123/kancolle-auto/wiki/Example-configs#example-3-1-5-monthly)
+>    * [2-5 Monthly](/mrmin123/kancolle-auto/wiki/Example-configs#example-4-2-5-monthly---north-route)
+>    * [3-5 Monthly](/mrmin123/kancolle-auto/wiki/Example-configs#example-5-3-5-monthly---north-route)
+> * [Quests section](/mrmin123/kancolle-auto/wiki/Example-configs#quests)
+
 ## General
 
 ### Example 1

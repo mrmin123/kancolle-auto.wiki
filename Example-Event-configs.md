@@ -1,4 +1,4 @@
-> ####Table of Contents
+> ##### Table of Contents
 > * [2016 Spring](/mrmin123/kancolle-auto/wiki/Example-Event-configs#2016-spring)
 >    * [E-2 Node D and F Farm](/mrmin123/kancolle-auto/wiki/Example-Event-configs#e-2-node-d-and-f-farm)
 > * [2016 Winter](/mrmin123/kancolle-auto/wiki/Example-Event-configs#2016-winter)

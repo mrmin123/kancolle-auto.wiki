@@ -4,9 +4,11 @@
 
 >**WARNINGS/DISCLAIMERS**
 
-> Automation is against the rules, and I make no guarantees that you will not be caught and penalized using kancolle-auto! Be smart about it! Don't spam expeditions and sorties nonstop 24/7! Try to mimic a human as much as possible with your use of this tool!
+> kancolle-auto is meant for educational purposes only. Actual and prolonged use of kancolle-auto may result in your account being banned. Remember that botting is against the rules!
 
-> If you let kancolle-auto sortie you might lose ships! I have not lost one in months and I'm fairly confident in the fleet damage status checking, but I make no guarantees! Also, if you let kancolle-auto use buckets, make sure you can spare them!
+> I make no guarantees that you will not be caught and penalized using kancolle-auto, so be smart about it. Don't spam expeditions and sorties nonstop 24/7. Try to mimic a human as much as possible with your use of this tool!
+
+> In addition, if you let kancolle-auto sortie you might lose ships! It is highly unlikely (multiple checks occur to prevent this from happening) but I make no guarantees! Also, if you let kancolle-auto use buckets, make sure you can spare them!
 
 ***
 

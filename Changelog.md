@@ -1,5 +1,5 @@
 #### 2016-05-25 ([release r4.1](https://github.com/mrmin123/kancolle-auto/releases/tag/r4.1))
-* Bugfix to combat module
+* Critical bugfix to combat module
 
 #### 2016-05-21 ([release r4](https://github.com/mrmin123/kancolle-auto/releases/tag/r4))
 * Implement global regions for each formation

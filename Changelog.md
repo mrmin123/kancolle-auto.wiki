@@ -1,3 +1,7 @@
+#### 2016-05-28
+* Add node D and E images for 2016 Spring E-2
+* Slight modification to expedition and sortie counting mechanism
+
 #### 2016-05-25 ([release r4.1](https://github.com/mrmin123/kancolle-auto/releases/tag/r4.1))
 * Critical bugfix to combat module
 

@@ -12,7 +12,7 @@
 
 ```
 [Combat]
-Enabled: False
+Enabled: True
 FleetComp: 2
 Area: E
 Subarea: 1-2

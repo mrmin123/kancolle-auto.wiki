@@ -51,6 +51,27 @@ PortCheck = True
 MedalStop = False
 ```
 
+#### E-7 Node D Farm
+```
+[Combat]
+Enabled: True
+FleetComp: 2
+Area: E
+Subarea: 3-2
+CombinedFleet: True
+Nodes: 2
+NodeSelects: _node_E-7-D
+Formations: combinedfleet_4, combinedfleet_4
+NightBattles: False, True
+RetreatLimit: 2
+RepairLimit: 1
+RepairTimeLimit: 0
+SubmarineSwitch: False
+CheckFatigue = True
+PortCheck = True
+MedalStop = False
+```
+
 
 ## 2016 Winter
 

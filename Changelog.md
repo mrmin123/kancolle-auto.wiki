@@ -1,3 +1,9 @@
+#### 2016-05-30
+* Add node D image for 2016 Spring E-4
+* Revise home refresh action pre-sortie to avoid some crash scenarios
+* Add/modify rejiggers in combat module
+* Update readme and config
+
 #### 2016-05-28
 * Add node D and E images for 2016 Spring E-2
 * Slight modification to expedition and sortie counting mechanism

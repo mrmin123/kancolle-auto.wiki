@@ -114,7 +114,7 @@ FleetComp: 0
 
 ## Combat
 
-#### Example 1 (Orel Cruising)
+#### 2-3 - Orel Cruising
 
 Combat enabled, using fleet comp 2, sortieing to map 2-3, not with a combined fleet, up to 5 nodes, line ahead on all nodes, no night battle only on first node, retreat at critical damage, repair all moderate damage and above, bucket for timers above 30 minutes, switch submarines, check fatigue/morale, don't check port (don't care about drops).
 
@@ -138,7 +138,7 @@ PortCheck = False
 MedalStop = False
 ```
 
-#### Example 2 (3-2-A grind)
+#### 3-2-A grind
 
 Combat enabled, using fleet comp 2, sortieing to map 3-2, not with a combined fleet, only the first node, line ahead, no night battle, retreat at critical damage (not that this matters), repair all moderate damage and above, bucket for timers above 1 hour, switch submarines, check fatigue/morale, check port to not lose any potential drops.
 
@@ -162,7 +162,7 @@ PortCheck = True
 MedalStop = False
 ```
 
-#### Example 3 (1-5 Monthly)
+#### 1-5 Monthly
 
 ```
 [Combat]
@@ -184,7 +184,7 @@ PortCheck = False
 MedalStop = True
 ```
 
-#### Example 4 (2-5 Monthly - North route)
+#### 2-5 Monthly - North route
 
 ```
 [Combat]
@@ -206,7 +206,7 @@ PortCheck = True
 MedalStop = True
 ```
 
-#### Example 5 (3-5 Monthly - North route)
+#### 3-5 Monthly - North route
 
 ```
 [Combat]
@@ -218,6 +218,28 @@ CombinedFleet: False
 Nodes: 4
 NodeSelects:
 Formations: line_ahead, line_ahead, line_ahead, line_ahead
+NightBattles: False, False, False, True
+RetreatLimit: 2
+RepairLimit: 1
+RepairTimeLimit: 0
+SubmarineSwitch: False
+CheckFatigue = True
+PortCheck = True
+MedalStop = True
+```
+
+#### 4-5 Monthly - Middle route
+
+```
+[Combat]
+Enabled: True
+FleetComp: 2
+Area: 4
+Subarea: 5
+CombinedFleet: False
+Nodes: 4
+NodeSelects: node_4-5-C
+Formations: line_ahead, line_abreast, line_ahead, line_ahead
 NightBattles: False, False, False, True
 RetreatLimit: 2
 RepairLimit: 1

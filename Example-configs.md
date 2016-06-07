@@ -4,7 +4,7 @@
 > * [Expeditions section](/mrmin123/kancolle-auto/wiki/Example-configs#expeditions)
 > * [PvP section](/mrmin123/kancolle-auto/wiki/Example-configs#pvp)
 > * [Combat section](/mrmin123/kancolle-auto/wiki/Example-configs#combat)
->    * [2-3 Orel Cruise](/mrmin123/kancolle-auto/wiki/Example-configs#orel-cruising)
+>    * [2-3 Orel Cruise](/mrmin123/kancolle-auto/wiki/Example-configs#2-3---orel-cruising)
 >    * [3-2-A grind](/mrmin123/kancolle-auto/wiki/Example-configs#3-2-a-grind)
 >    * [1-5 Monthly](/mrmin123/kancolle-auto/wiki/Example-configs#1-5-monthly)
 >    * [2-5 Monthly - North route](/mrmin123/kancolle-auto/wiki/Example-configs#2-5-monthly---north-route)

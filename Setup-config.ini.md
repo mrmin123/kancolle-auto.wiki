@@ -1,6 +1,13 @@
 The script will load `config.ini` in the main `kancolle-auto` folder for your user settings. This allows you to quickly switch between configs by renaming them and cycling them back in as `config.ini` and restarting the kancolle-auto.
 
-The config file is split up into six sections: [General](/mrmin123/kancolle-auto/wiki/Setup-config.ini#general), [ScheduleSleep](/mrmin123/kancolle-auto/wiki/Setup-config.ini#scheduledsleep), [Expedition](/mrmin123/kancolle-auto/wiki/Setup-config.ini#expeditions), [PvP](/mrmin123/kancolle-auto/wiki/Setup-config.ini#pvp), [Combat](/mrmin123/kancolle-auto/wiki/Setup-config.ini#combat), and [Quests](/mrmin123/kancolle-auto/wiki/Setup-config.ini#quests).
+The config file is split up into the following six sections:
+
+> * [General](/mrmin123/kancolle-auto/wiki/Setup-config.ini#general)
+> * [ScheduleSleep](/mrmin123/kancolle-auto/wiki/Setup-config.ini#scheduledsleep)
+> * [Expedition](/mrmin123/kancolle-auto/wiki/Setup-config.ini#expeditions)
+> * [PvP](/mrmin123/kancolle-auto/wiki/Setup-config.ini#pvp)
+> * [Combat](/mrmin123/kancolle-auto/wiki/Setup-config.ini#combat)
+> * [Quests](/mrmin123/kancolle-auto/wiki/Setup-config.ini#quests)
 
 ## General
 **Program** &mdash; The program/window name of your Kancolle container. Make this string match the name of your Kancolle window as close as possible. If you're playing within a browser, the browser name should suffice, unless you have multiple windows of the same browser window open. If you're using another Viewer program, input its name.

@@ -138,7 +138,7 @@ The config file is split up into the following six sections:
 
 * *Valid values: `True` to enable stopping on medal award, `False` to disable*
 
-**LastNodePush** &mdash; Define whether or not kancolle-auto should push to the node after the last specified combat node. Useful for automating maps where the last node is a resource/non-combat node, such as 1-6. Setting to this to `True` allows kancolle-auto to **bypass any damage checks after the last specified combat node**, so it should **only be used on maps where the routing is 100% predetermined** and the **last node is for certain a resource/non-combat node, such as 1-6**, otherwise you **risk losing ships!**. kancolle-auto itself does not know whether or not the last node is a non-combat node. You must check this yourself!
+**LastNodePush** &mdash; Define whether or not kancolle-auto should push to the node after the last specified combat node. Useful for automating maps where the last node is a resource/non-combat node, such as 1-6. Setting to this to `True` allows kancolle-auto to **bypass any damage checks after the last specified combat node**, so it should **only be used on maps where the routing is 100% predetermined** and the **last node is for certain a resource/non-combat node, such as 1-6**, otherwise you **risk losing ships!** kancolle-auto itself does not know whether or not the last node is a non-combat node. You must check this yourself!
 
 * *Valid values: `True` to enable pushing past last specified combat node, `False` to disable*
 

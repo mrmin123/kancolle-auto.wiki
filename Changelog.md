@@ -1,8 +1,9 @@
-#### 2016-06-09 ([release r4.2](https://github.com/mrmin123/kancolle-auto/releases/tag/r4.2))
+#### 2016-06-09 ([release r4.2](https://github.com/mrmin123/kancolle-auto/releases/tag/4.2))
 * Implement `LastNodePush`, which makes kancolle-auto 'push' past the last specified combat node, regardless of fleet damage states. Useful for maps where the last node is a resource/non-combat node like 1-6
 * Improve tracking of completed sorties
 * Bugfix in PvP module
 * Bugfix in Quests module
+* Remove 2016 Spring event elements
 * Implement additional catbomb check post-expedition
 
 #### 2016-05-30

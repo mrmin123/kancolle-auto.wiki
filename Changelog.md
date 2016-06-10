@@ -3,6 +3,7 @@
 * Improve tracking of completed sorties
 * Bugfix in PvP module
 * Bugfix in Quests module
+* Implement additional catbomb check post-expedition
 
 #### 2016-05-30
 * Add node D image for 2016 Spring E-4

@@ -183,6 +183,30 @@ SubmarineSwitch: False
 CheckFatigue = True
 PortCheck = False
 MedalStop = True
+LastNodePush: False
+```
+
+#### 1-6 Monthly - South route
+
+```
+[Combat]
+Enabled: True
+FleetComp: 2
+Area: 1
+Subarea: 6
+CombinedFleet: False
+Nodes: 3
+NodeSelects:
+Formations: line_abreast, diamond, line_ahead
+NightBattles: False, False, False
+RetreatLimit: 2
+RepairLimit: 1
+RepairTimeLimit: 0
+SubmarineSwitch: False
+CheckFatigue = True
+PortCheck = False
+MedalStop = False
+LastNodePush: True
 ```
 
 #### 2-5 Monthly - North route
@@ -205,6 +229,7 @@ SubmarineSwitch: False
 CheckFatigue = True
 PortCheck = True
 MedalStop = True
+LastNodePush: False
 ```
 
 #### 3-5 Monthly - North route
@@ -227,6 +252,7 @@ SubmarineSwitch: False
 CheckFatigue = True
 PortCheck = True
 MedalStop = True
+LastNodePush: False
 ```
 
 #### 4-5 Monthly - Middle route
@@ -249,6 +275,7 @@ SubmarineSwitch: False
 CheckFatigue = True
 PortCheck = True
 MedalStop = True
+LastNodePush: False
 ```
 
 ## Quests

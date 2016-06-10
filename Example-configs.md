@@ -7,6 +7,7 @@
 >    * [2-3 Orel Cruise](/mrmin123/kancolle-auto/wiki/Example-configs#2-3---orel-cruising)
 >    * [3-2-A grind](/mrmin123/kancolle-auto/wiki/Example-configs#3-2-a-grind)
 >    * [1-5 Monthly](/mrmin123/kancolle-auto/wiki/Example-configs#1-5-monthly)
+>    * [1-6 Monthly - South route)(/mrmin123/kancolle-auto/wiki/Example-configs#1-6-monthly---south-route)
 >    * [2-5 Monthly - North route](/mrmin123/kancolle-auto/wiki/Example-configs#2-5-monthly---north-route)
 >    * [3-5 Monthly - North route](/mrmin123/kancolle-auto/wiki/Example-configs#3-5-monthly---north-route)
 >    * [4-5 Monthly - Middle route](/mrmin123/kancolle-auto/wiki/Example-configs#4-5-monthly---middle-route)

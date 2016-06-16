@@ -1,3 +1,8 @@
+#### 2016-06-15
+* Re-support Quests after the June 10th 2016 Quests UI update to Kantai Collection
+* Remove unnecessary last crash timer check from catbomb recovery routine
+* Improve catbomb recovery routine
+
 #### 2016-06-09 ([release r4.2](https://github.com/mrmin123/kancolle-auto/releases/tag/4.2))
 * Implement `LastNodePush`, which makes kancolle-auto 'push' past the last specified combat node, regardless of fleet damage states. Useful for maps where the last node is a resource/non-combat node like 1-6 (please be careful when using this feature!!!!)
 * Improve tracking of completed sorties

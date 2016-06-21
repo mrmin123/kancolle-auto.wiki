@@ -1,3 +1,7 @@
+#### 2016-06-21
+* Update sub switch image
+* Update quest image
+
 #### 2016-06-15
 * Re-support Quests after the June 10th 2016 Quests UI update to Kantai Collection
 * Remove unnecessary last crash timer check from catbomb recovery routine

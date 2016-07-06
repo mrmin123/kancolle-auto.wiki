@@ -1,5 +1,6 @@
 #### 2016-07-05
 * Update Submarine Switch images (thanks to @diceman112)
+* Update bw6, bw7, c8 quest images
 
 #### 2016-06-22
 * Update bd4 and bd6 quest images

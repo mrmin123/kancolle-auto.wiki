@@ -138,6 +138,7 @@ SubmarineSwitch: True
 CheckFatigue = True
 PortCheck = False
 MedalStop = False
+LastNodePush: False
 ```
 
 #### 3-2-A grind
@@ -162,6 +163,7 @@ SubmarineSwitch: True
 CheckFatigue = True
 PortCheck = True
 MedalStop = False
+LastNodePush: False
 ```
 
 #### 1-5 Monthly

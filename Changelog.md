@@ -1,4 +1,4 @@
-#### 2016-07-05
+#### 2016-07-05 ([release r4.3](https://github.com/mrmin123/kancolle-auto/releases/tag/4.3))
 * Update Submarine Switch images (thanks to @diceman112)
 * Update bw6, bw7, bw10, c8 quest images. All quest images now updated
 

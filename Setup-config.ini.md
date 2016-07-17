@@ -3,7 +3,8 @@ The script will load `config.ini` in the main `kancolle-auto` folder for your us
 The config file is split up into the following six sections:
 
 > * [General](/mrmin123/kancolle-auto/wiki/Setup-config.ini#general)
-> * [ScheduleSleep](/mrmin123/kancolle-auto/wiki/Setup-config.ini#scheduledsleep)
+> * [ScheduledSleep](/mrmin123/kancolle-auto/wiki/Setup-config.ini#scheduledsleep)
+> * [ScheduledStop](/mrmin123/kancolle-auto/wiki/Setup-config.ini#scheduledstop)
 > * [Expedition](/mrmin123/kancolle-auto/wiki/Setup-config.ini#expeditions)
 > * [PvP](/mrmin123/kancolle-auto/wiki/Setup-config.ini#pvp)
 > * [Combat](/mrmin123/kancolle-auto/wiki/Setup-config.ini#combat)

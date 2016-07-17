@@ -1,6 +1,8 @@
 #### 2016-07-17
 * Re-work Quests module to be more flexible (see [#198](https://github.com/mrmin123/kancolle-auto/issues/198))
 * Changes to OCR functions in `util` to support changes related to above item
+* Add support for `ScheduledStop`
+* Organized and moved code around
 
 #### 2016-07-05 ([release r4.3](https://github.com/mrmin123/kancolle-auto/releases/tag/4.3))
 * Update Submarine Switch images (thanks to @diceman112)

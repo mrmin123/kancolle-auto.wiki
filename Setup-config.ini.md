@@ -30,10 +30,6 @@ The config file is split up into the following six sections:
 
 * *Valid values: any integer including `0` and above*
 
-**SleepModifier** &mdash; If you have a slow computer/internet connection, you may encounter frequent crashes as it takes your game longer than expected to load screens and graphics in the game client. If you encounter this, raise this value by whole seconds (integer only) to increase the length of all sleep timers in kancolle-auto, giving your game client more time to load pages and assets.
-
-* *Valid values: any integer above `0`, in seconds
-
 **SleepModifier** &mdash; If you're encountering frequent `FindFailed` errors it may be due to the sleep/wait timers not being optimized for your KanColle experience. Increasing this value will increase the length of all sleep/wait timers in the game, which may help reduce the frequency of such crashes.
 
 * *Valid values: any integer including `0` and above*
@@ -51,6 +47,19 @@ The config file is split up into the following six sections:
 **SleepLength** &mdash; Define roughly how long Schedule Sleep should last, in hours (decimals are OK). Anywhere beween 0 to 10 minutes are added randomly to the actual timer.
 
 * *Example: `3.5` means that kancolle-auto will sleep for a period of time between 3 hours and 30 minutes and 3 hours and 40 minutes
+
+## ScheduledStop
+**Enabled** &mdash; Define whether or not you want kancolle-auto to stop after a set number of hours, expeditions, sorties, or PvP. You will have to restart kancolle-auto manually after it stops via ScheduledStop.
+
+* *Valid values: `True` to enable scheduled sleep, `False` to disable*
+
+**Mode** &mdash; Define what you want to base the count for the ScheduledStop on.
+
+* *Valid values: `time`, `expedition`, `sortie`, or `pvp`*
+
+**Count** &mdash; Define after how many of the above kancolle-auto should stop itself. Integer values only. If the above Mode is `time`, it will stop after the number of hours specified here.
+
+* *Valid values: any integer above `1`*
 
 ## Expeditions
 **Enabled** &mdash; Define whether or not you want kancolle-auto to automatically run expeditions.

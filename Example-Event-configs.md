@@ -6,6 +6,31 @@
 > * [2016 Winter](/mrmin123/kancolle-auto/wiki/Example-Event-configs#2016-winter)
 >    * [E-3 Boss HP bar farm](/mrmin123/kancolle-auto/wiki/Example-Event-configs#e-3-boss-hp-bar-farm)
 
+## 2016 Summer
+
+#### E-1
+
+```
+[Combat]
+Enabled: True
+FleetComp: 2
+Area: E
+Subarea: 1-1
+CombinedFleet: False
+Nodes: 4
+NodeSelects: 
+Formations: line_abreast, line_abreast, line_ahead, line_abreast
+NightBattles: False, False, False, True
+RetreatLimit: 2
+RepairLimit: 1
+RepairTimeLimit: 0
+SubmarineSwitch: False
+CheckFatigue = True
+PortCheck = True
+MedalStop = False
+LastNodePush: False
+```
+
 ## 2016 Spring
 
 #### E-2 Node F Farm

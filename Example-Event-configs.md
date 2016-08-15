@@ -31,6 +31,29 @@ MedalStop = False
 LastNodePush: False
 ```
 
+#### E-2
+
+```
+[Combat]
+Enabled: True
+FleetComp: 2
+Area: E
+Subarea: 1-2
+CombinedFleet: False
+Nodes: 5
+NodeSelects: 
+Formations: line_abreast, line_ahead, diamond, line_ahead, line_ahead
+NightBattles: False, False, False, False, True
+RetreatLimit: 2
+RepairLimit: 1
+RepairTimeLimit: 0
+SubmarineSwitch: False
+CheckFatigue: True
+PortCheck: True
+MedalStop: False
+LastNodePush: False
+```
+
 ## 2016 Spring
 
 #### E-2 Node F Farm

@@ -8,7 +8,7 @@
 
 ## 2016 Summer
 
-#### E-1
+#### E-1 Farm
 
 ```
 [Combat]
@@ -31,7 +31,7 @@ MedalStop = False
 LastNodePush: False
 ```
 
-#### E-2
+#### E-2 Farm
 
 ```
 [Combat]
@@ -52,6 +52,13 @@ CheckFatigue: True
 PortCheck: True
 MedalStop: False
 LastNodePush: False
+
+[LBAS]
+Enabled: True
+EnabledGroups: 1
+Group1Nodes: _node_lbas_E-2-I_1.png, _node_lbas_E-2-I_2.png
+Group2Nodes:
+Group3Nodes:
 ```
 
 ## 2016 Spring

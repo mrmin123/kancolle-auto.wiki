@@ -1,7 +1,7 @@
 > ##### Table of Contents
 > * [2016 Summer](/mrmin123/kancolle-auto/wiki/Example-Event-configs#2016-summer)
->    * [E-2 Boss Farm](/mrmin123/kancolle-auto/wiki/Example-Event-configs#e-1-boss-farm)
->    * [E-3 Boss Farm](/mrmin123/kancolle-auto/wiki/Example-Event-configs#e-2-boss-farm)
+>    * [E-1 Boss Farm](/mrmin123/kancolle-auto/wiki/Example-Event-configs#e-1-boss-farm)
+>    * [E-2 Boss Farm](/mrmin123/kancolle-auto/wiki/Example-Event-configs#e-2-boss-farm)
 > * [2016 Spring](/mrmin123/kancolle-auto/wiki/Example-Event-configs#2016-spring)
 >    * [E-2 Node F Farm](/mrmin123/kancolle-auto/wiki/Example-Event-configs#e-2-node-f-farm)
 >    * [E-3 Node D and F Farm](/mrmin123/kancolle-auto/wiki/Example-Event-configs#e-3-node-d-and-f-farm)

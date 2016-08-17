@@ -8,7 +8,7 @@
 
 ## 2016 Summer
 
-#### E-1 Farm
+#### E-1 Boss Farm
 
 ```
 [Combat]
@@ -31,7 +31,7 @@ MedalStop = False
 LastNodePush: False
 ```
 
-#### E-2 Farm
+#### E-2 Boss Farm
 
 ```
 [Combat]

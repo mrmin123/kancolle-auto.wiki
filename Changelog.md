@@ -1,3 +1,15 @@
+#### 2016-08-18 ([release r5](https://github.com/mrmin123/kancolle-auto/releases/tag/5))
+* 2016 Summer Event support added
+  * Panel images for all maps
+  * Node select images for E-4
+  * LBAS node select images for E-2, E-3, E-4
+* Added LBAS resupply and sortie support for event maps
+* Added pre-boss support and boss support expedition support
+* Added additional check to improve fleet status checking mid-sortie
+* Updated README, config file, and ISSUE_TEMPLATE
+* Other minor tweaks and improvements
+* Added debug method for rudimentary image match checking
+
 #### 2016-07-17
 * Re-work Quests module to be more flexible (see [#198](https://github.com/mrmin123/kancolle-auto/issues/198))
 * Changes to OCR functions in `util` to support changes related to above item

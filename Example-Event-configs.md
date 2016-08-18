@@ -64,6 +64,35 @@ Group2Nodes:
 Group3Nodes:
 ```
 
+#### E-4 Boss Farm
+```
+[Combat]
+Enabled: True
+FleetComp: 2
+Area: E
+Subarea: 2-1
+CombinedFleet: True
+Nodes: 6
+NodeSelects: _node_E-4-E
+Formations: combinedfleet_4, combinedfleet_4, line_ahead, combinedfleet_3, combinedfleet_3, combinedfleet_4
+NightBattles: False, False, False, False, False, True
+RetreatLimit: 2
+RepairLimit: 1
+RepairTimeLimit: 0
+SubmarineSwitch: False
+CheckFatigue: True
+PortCheck: True
+MedalStop: False
+LastNodePush: False
+
+[LBAS]
+Enabled: True
+EnabledGroups: 1, 2
+Group1Nodes: _node_lbas_E-4-I_1, _node_lbas_E-4-I_2
+Group2Nodes: _node_lbas_E-4-I_1, _node_lbas_E-4-I_2
+Group3Nodes:
+```
+
 ## 2016 Spring
 
 #### E-2 Node F Farm

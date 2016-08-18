@@ -87,7 +87,7 @@ LastNodePush: False
 
 [LBAS]
 Enabled: True
-EnabledGroups: 1, 2
+EnabledGroups: 1, 2, 3
 Group1Nodes: _node_lbas_E-4-I_1, _node_lbas_E-4-I_2
 Group2Nodes: _node_lbas_E-4-I_1, _node_lbas_E-4-I_2
 Group3Nodes:

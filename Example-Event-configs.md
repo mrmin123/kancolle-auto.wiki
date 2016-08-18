@@ -59,7 +59,7 @@ LastNodePush: False
 [LBAS]
 Enabled: True
 EnabledGroups: 1
-Group1Nodes: _node_lbas_E-2-I_1.png, _node_lbas_E-2-I_2.png
+Group1Nodes: _node_lbas_E-2-I_1, _node_lbas_E-2-I_2
 Group2Nodes:
 Group3Nodes:
 ```

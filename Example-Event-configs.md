@@ -75,7 +75,7 @@ FleetComp: 2
 Area: E
 Subarea: 2-1
 CombinedFleet: True
-Nodes: 6
+Nodes: 2
 NodeSelects: _node_E-4-E
 Formations: combinedfleet_4, combinedfleet_4
 NightBattles: False, True

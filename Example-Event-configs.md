@@ -7,7 +7,7 @@
 >    * [E-3 Node D and F Farm](/mrmin123/kancolle-auto/wiki/Example-Event-configs#e-3-node-d-and-f-farm)
 >    * [E-7 Node D Farm](/mrmin123/kancolle-auto/wiki/Example-Event-configs#e-7-node-d-farm)
 > * [2016 Winter](/mrmin123/kancolle-auto/wiki/Example-Event-configs#2016-winter)
->    * [E-3 Boss HP bar farm](/mrmin123/kancolle-auto/wiki/Example-Event-configs#e-3-boss-hp-bar-farm)
+>    * [E-3 Boss Chipping](/mrmin123/kancolle-auto/wiki/Example-Event-configs#e-3-boss-chipping)
 
 ## 2016 Summer
 
@@ -56,6 +56,7 @@ PortCheck: True
 MedalStop: False
 LastNodePush: False
 
+
 [LBAS]
 Enabled: True
 EnabledGroups: 1
@@ -64,8 +65,46 @@ Group2Nodes:
 Group3Nodes:
 ```
 
-#### E-4 Boss Farm
+#### E-4 Node I Farm
 ```
+[Combat]
+Enabled: True
+FleetComp: 2
+Area: E
+Subarea: 2-1
+CombinedFleet: True
+Nodes: 6
+NodeSelects: _node_E-4-E
+Formations: combinedfleet_4, combinedfleet_4
+NightBattles: False, True
+RetreatLimit: 2
+RepairLimit: 1
+RepairTimeLimit: 0
+SubmarineSwitch: False
+CheckFatigue: True
+PortCheck: True
+MedalStop: False
+LastNodePush: False
+
+
+[LBAS]
+Enabled: True
+EnabledGroups: 1, 2, 3
+Group1Nodes: _node_lbas_E-4-I_1, _node_lbas_E-4-I_2
+Group2Nodes: _node_lbas_E-4-I_1, _node_lbas_E-4-I_2
+Group3Nodes:
+```
+
+#### E-4 Boss Chipping/LD
+
+```
+[Expeditions]
+Enabled: True
+Fleet2: 
+Fleet3: 9999
+Fleet4: 
+
+
 [Combat]
 Enabled: True
 FleetComp: 2
@@ -85,12 +124,13 @@ PortCheck: True
 MedalStop: False
 LastNodePush: False
 
+
 [LBAS]
 Enabled: True
 EnabledGroups: 1, 2, 3
 Group1Nodes: _node_lbas_E-4-I_1, _node_lbas_E-4-I_2
 Group2Nodes: _node_lbas_E-4-I_1, _node_lbas_E-4-I_2
-Group3Nodes:
+Group3Nodes: _node_lbas_E-4-M_1, _node_lbas_E-4-Q_1
 ```
 
 ## 2016 Spring
@@ -163,7 +203,7 @@ MedalStop = False
 
 ## 2016 Winter
 
-#### E-3 Boss HP bar farm
+#### E-3 Boss Chipping
 
 ```
 [Combat]

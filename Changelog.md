@@ -1,3 +1,6 @@
+#### 2016-08-24
+* Restructured to handle viewer popups
+
 #### 2016-08-21
 * Add additional 2016 Summer Event E-4 assets
 * Made Event pre-boss and boss node support expeditions more future proof. They are defined as expeditions 9998 and 9999, respectively

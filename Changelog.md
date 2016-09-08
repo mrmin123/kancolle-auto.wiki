@@ -1,3 +1,11 @@
+#### 2016-09-07
+* Replace 4-4 panel image (thanks to @diceman112)
+
+#### 2016-09-05
+* Separate out config file descriptions into `config_detailed.ini`
+* Separate out submarine switcher in config into its own section
+* Bugfix in OCR function
+
 #### 2016-08-24
 * Restructured to handle viewer popups
 

@@ -1,3 +1,7 @@
+#### 2016-10-13
+* Re-structure Quest module, `QuestNode` object, and Quest trees
+* Add extra Quest item to catch erroneous bw4 OCR readings
+
 #### 2016-09-07
 * Replace 4-4 panel image (thanks to @diceman112)
 

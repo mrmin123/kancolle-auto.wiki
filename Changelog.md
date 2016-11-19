@@ -1,3 +1,6 @@
+#### 2016-11-19
+* Add support for 2016 Winter Event (thanks to @diceman112)
+
 #### 2016-10-13
 * Re-structure Quest module, `QuestNode` object, and Quest trees
 * Add extra Quest item to catch erroneous bw4 OCR readings

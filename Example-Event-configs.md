@@ -11,6 +11,37 @@
 > * [2016 Winter](/mrmin123/kancolle-auto/wiki/Example-Event-configs#2016-winter)
 >    * [E-3 Boss Chipping](/mrmin123/kancolle-auto/wiki/Example-Event-configs#e-3-boss-chipping)
 
+## 2016 Fall
+
+#### E-2 Boss Farm
+
+```
+[Combat]
+Enabled: True
+FleetComp: 2
+Area: E
+Subarea: 1-2
+CombinedFleet: False
+Nodes: 5
+NodeSelects:
+Formations: line_ahead, diamond, line_ahead, diamond, line_ahead
+NightBattles: False, False, False, False, True
+RetreatLimit: 2
+RepairLimit: 1
+RepairTimeLimit: 0030
+CheckFatigue = True
+PortCheck = True
+MedalStop = False
+LastNodePush: False
+
+[LBAS]
+Enabled: True
+EnabledGroups: 1
+Group1Nodes: _node_lbas_E-2-O_1, _node_lbas_E-2-O_2
+Group2Nodes:
+Group3Nodes:
+```
+
 ## 2016 Summer
 
 #### E-1 Boss Farm

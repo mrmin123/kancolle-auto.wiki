@@ -25,7 +25,7 @@ Area: E
 Subarea: 1-2
 CombinedFleet: False
 Nodes: 5
-NodeSelects:
+NodeSelects: _node_E-2-K
 Formations: line_ahead, diamond, line_ahead, diamond, line_ahead
 NightBattles: False, False, False, False, True
 RetreatLimit: 2

@@ -1,3 +1,6 @@
+#### 2016-11-26
+* Revise images for 2016 Winter Event
+
 #### 2016-11-20
 * Revise images for 2016 Winter Event (thanks to @diceman112)
 

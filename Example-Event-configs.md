@@ -44,6 +44,34 @@ Group2Nodes:
 Group3Nodes:
 ```
 
+#### E-3 Boss Farm
+
+```
+[Expeditions]
+Enabled: True
+Fleet2: 
+Fleet3: 9999
+Fleet4: 
+
+[Combat]
+Enabled: True
+FleetComp: 2
+Area: E
+Subarea: 1-3
+CombinedFleet: True
+Nodes: 4
+NodeSelects: _node_E-3-I
+Formations: combinedfleet_1, combinedfleet_3, combinedfleet_3, combinedfleet_4
+NightBattles: False, False, False, True
+RetreatLimit: 2
+RepairLimit: 1
+RepairTimeLimit: 0030
+CheckFatigue = True
+PortCheck = True
+MedalStop = False
+LastNodePush: False
+```
+
 ## 2016 Summer
 
 #### E-1 Boss Farm

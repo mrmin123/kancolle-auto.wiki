@@ -6,4 +6,7 @@
     * [Example Event configs](/mrmin123/kancolle-auto/wiki/Example-Event-configs)
   3. [Setup kancolle](/mrmin123/kancolle-auto/wiki/Setup-kancolle)
 * [Troubleshooting](/mrmin123/kancolle-auto/wiki/Troubleshooting)
+
+***
+
 * [**Changelog**](/mrmin123/kancolle-auto/wiki/Changelog)

@@ -72,6 +72,56 @@ MedalStop = False
 LastNodePush: False
 ```
 
+#### E-4 TP Phase
+
+```
+[Combat]
+Enabled: True
+FleetComp: 2
+Area: E
+Subarea: 2-1
+CombinedFleet: False
+Nodes: 3
+NodeSelects:
+Formations: line_ahead
+NightBattles: False, False, True
+RetreatLimit: 2
+RepairLimit: 1
+RepairTimeLimit: 0030
+CheckFatigue = True
+PortCheck = True
+MedalStop = False
+LastNodePush: False
+```
+
+#### E-4 HP Phase
+
+```
+[Expeditions]
+Enabled: True
+Fleet2: 9999
+Fleet3: 
+Fleet4: 
+
+[Combat]
+Enabled: True
+FleetComp: 2
+Area: E
+Subarea: 2-1
+CombinedFleet: False
+Nodes: 5
+NodeSelects:
+Formations: diamond, line_abreast, line_ahead, diamond, line_ahead
+NightBattles: False, False, False, False, True
+RetreatLimit: 2
+RepairLimit: 0
+RepairTimeLimit: 0030
+CheckFatigue = True
+PortCheck = True
+MedalStop = False
+LastNodePush: False
+```
+
 ## 2016 Summer
 
 #### E-1 Boss Farm

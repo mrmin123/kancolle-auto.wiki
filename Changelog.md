@@ -1,3 +1,6 @@
+#### 2016-12-03
+* Add additional images for 2016 Winter Event
+
 #### 2016-11-27
 * Update Event expedition icon for 2016 Winter Event
 * Update LBAS resupply logic to use the new one-click resupply button

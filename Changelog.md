@@ -1,3 +1,7 @@
+#### 2016-12-05
+* Revise submarine switch module to support more granular choice of submarines
+* Revise FCF logic to better support ship drops before FCF screen check
+
 #### 2016-12-03
 * Add additional images for 2016 Winter Event
 

@@ -134,11 +134,14 @@ NightBattles: False
 RetreatLimit: 2
 RepairLimit: 1
 RepairTimeLimit: 0030
-SubmarineSwitch: True
 CheckFatigue = True
 PortCheck = False
 MedalStop = False
 LastNodePush: False
+
+[SubmarineSwitch]
+Enabled: True
+EnabledSubs: all
 ```
 
 #### 3-2-A grind
@@ -159,11 +162,14 @@ NightBattles: False
 RetreatLimit: 2
 RepairLimit: 1
 RepairTimeLimit: 0100
-SubmarineSwitch: True
 CheckFatigue = True
 PortCheck = True
 MedalStop = False
 LastNodePush: False
+
+[SubmarineSwitch]
+Enabled: True
+EnabledSubs: all
 ```
 
 #### 1-5 Monthly
@@ -182,7 +188,6 @@ NightBattles: False, False, False, False
 RetreatLimit: 2
 RepairLimit: 1
 RepairTimeLimit: 0
-SubmarineSwitch: False
 CheckFatigue = True
 PortCheck = False
 MedalStop = True
@@ -205,7 +210,6 @@ NightBattles: False, False, False
 RetreatLimit: 2
 RepairLimit: 1
 RepairTimeLimit: 0
-SubmarineSwitch: False
 CheckFatigue = True
 PortCheck = False
 MedalStop = False
@@ -228,7 +232,6 @@ NightBattles: False, False, True
 RetreatLimit: 2
 RepairLimit: 1
 RepairTimeLimit: 0
-SubmarineSwitch: False
 CheckFatigue = True
 PortCheck = True
 MedalStop = True
@@ -251,7 +254,6 @@ NightBattles: False, False, False, True
 RetreatLimit: 2
 RepairLimit: 1
 RepairTimeLimit: 0
-SubmarineSwitch: False
 CheckFatigue = True
 PortCheck = True
 MedalStop = True
@@ -274,7 +276,6 @@ NightBattles: False, False, False, True
 RetreatLimit: 2
 RepairLimit: 1
 RepairTimeLimit: 0
-SubmarineSwitch: False
 CheckFatigue = True
 PortCheck = True
 MedalStop = True

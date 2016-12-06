@@ -1,4 +1,4 @@
-#### 2016-12-05 ([release r6](https://github.com/mrmin123/kancolle-auto/releases/tag/6))
+#### 2016-12-05 ([Release 6](https://github.com/mrmin123/kancolle-auto/releases/tag/6))
 * Revise submarine switch module to support more granular choice of submarines
 * Revise FCF logic to better support ship drops before FCF screen check
 
@@ -39,7 +39,7 @@
 * Minor changes to README and config file
 * Other minor changes
 
-#### 2016-08-18 ([release r5](https://github.com/mrmin123/kancolle-auto/releases/tag/5))
+#### 2016-08-18 ([Release 5](https://github.com/mrmin123/kancolle-auto/releases/tag/5))
 * Add support for 2016 Summer Event
   * Panel images for all maps
   * Node select images for E-4
@@ -57,7 +57,7 @@
 * Add support for `ScheduledStop`
 * Organized and moved code around
 
-#### 2016-07-05 ([release r4.3](https://github.com/mrmin123/kancolle-auto/releases/tag/4.3))
+#### 2016-07-05 ([Release 4.3](https://github.com/mrmin123/kancolle-auto/releases/tag/4.3))
 * Update Submarine Switch images (thanks to @diceman112)
 * Update bw6, bw7, bw10, c8 quest images. All quest images now updated
 
@@ -73,7 +73,7 @@
 * Remove unnecessary last crash timer check from catbomb recovery routine
 * Improve catbomb recovery routine
 
-#### 2016-06-09 ([release r4.2](https://github.com/mrmin123/kancolle-auto/releases/tag/4.2))
+#### 2016-06-09 ([release 4.2](https://github.com/mrmin123/kancolle-auto/releases/tag/4.2))
 * Implement `LastNodePush`, which makes kancolle-auto 'push' past the last specified combat node, regardless of fleet damage states. Useful for maps where the last node is a resource/non-combat node like 1-6 (please be careful when using this feature!!!!)
 * Improve tracking of completed sorties
 * Bugfix in PvP module
@@ -91,7 +91,7 @@
 * Add node D and E images for 2016 Spring E-2
 * Slight modification to expedition and sortie counting mechanism
 
-#### 2016-05-25 ([release r4.1](https://github.com/mrmin123/kancolle-auto/releases/tag/r4.1))
+#### 2016-05-25 ([release 4.1](https://github.com/mrmin123/kancolle-auto/releases/tag/r4.1))
 * Critical bugfix to combat module
 
 #### 2016-05-21 ([release r4](https://github.com/mrmin123/kancolle-auto/releases/tag/r4))

@@ -8,6 +8,8 @@ The config file is split up into the following six sections:
 > * [Expedition](/mrmin123/kancolle-auto/wiki/Setup-config.ini#expeditions)
 > * [PvP](/mrmin123/kancolle-auto/wiki/Setup-config.ini#pvp)
 > * [Combat](/mrmin123/kancolle-auto/wiki/Setup-config.ini#combat)
+> * [SubmarineSwitch](/mrmin123/kancolle-auto/wiki/Setup-config.ini#submarineswitch)
+> * [LBAS](/mrmin123/kancolle-auto/wiki/Setup-config.ini#lbas)
 > * [Quests](/mrmin123/kancolle-auto/wiki/Setup-config.ini#quests)
 
 ## General
@@ -107,17 +109,17 @@ The config file is split up into the following six sections:
 
 **NodeSelects** &mdash; Define any node selections you would like kancolle-auto to perform on the map you are sortieing to. The values should be the name of the image of the node you are trying to select. The image should be a 70px by 70px uncompressed `png` image put in the `combat.sikuli` folder. A pair of example images have been included at the moment, both for the 2016 Winter event: `_node_E-2-I` is for map E-2 node I, while `_node_E-3-K` is for map E-3 node K. Please generate your own node images based on these guidelines, and feel free to create a pull request/issue ticket with the images if you'd like to share them.
 
-* *Valid values: name of image of node in `combat.sikuli` folder; multiple values can be comma-separated*
+* *Valid values: name of image of node in `combat.sikuli` folder; multiple values should be comma-separated*
 
 **Formations** &mdash; Define which formation to use at each combat node, separate by commas. If you specify less formations than the number of **Nodes**, kancolle-auto will automatically use `line_ahead` for the remaining nodes. For Combined Fleet sorties, all nodes' formations must be defined.
 
-* *Valid values: `line_ahead`, `double_line`, `diamond`, `echelon`, `line_abreast`; multiple values can be comma-separated*
-* *Valid values (Combined Fleet): `combinedfleet_1`, `combinedfleet_2`, `combinedfleet_3`, `combinedfleet_4`; multiple values can be comma-separated*
+* *Valid values: `line_ahead`, `double_line`, `diamond`, `echelon`, `line_abreast`; multiple values should be comma-separated*
+* *Valid values (Combined Fleet): `combinedfleet_1`, `combinedfleet_2`, `combinedfleet_3`, `combinedfleet_4`; multiple values should be comma-separated*
 * *Examples: `line_ahead` if you're running 3-2-A (1st node only), 'line_abreast, line_abreast, line_abreast, line_abreast` if you're running 1-5 (all submarine nodes)*
 
 **NightBattles** &mdash; Define whether or not to engage in night battle at each combat node, separated by commas. If you specify less values than the number of **Nodes**, kancolle-auto will automatically use `True` for the remaining nodes.
 
-* *Valid values: `True` to engage in night battle, `False` to decline night battle; multiple values can be comma-separated*
+* *Valid values: `True` to engage in night battle, `False` to decline night battle; multiple values should be comma-separated*
 * *Examples: `False` if you're running 3-2-A, `False, True, True, True, True` or just `False` if you're running 2-3 (Orel Cruising; night battle at everything but 1st node)*
 
 **RetreatLimit** &mdash; Define how much your ships can be damaged before you retreat from the sortie. kancolle-auto will automatically retreat from sortie if one or more ships are at or below this threshold.
@@ -131,10 +133,6 @@ The config file is split up into the following six sections:
 **RepairTimeLimit** &mdash; Define the upper limit (in HHMM format) of the repair timer before kancolle-auto uses a bucket to repair the ship.
 
 * *Examples: `0` if you want all repairs to use a bucket (useful if all ships are high leveled), `0030` if you want buckets to be used if the repair timer is longer than 30 minutes, `0200` if you want buckets to be used if the repair timer is longer than 2 hours, `9900` if you never want buckets to be used*
-
-**SubmarineSwitch** &mdash; Define whether or not you want kancolle-auto to switch out any submarines in your fleet after repairs. If a submarine switch is successful, and your fleet is ready to sortie again, sortie will occur again immediately as long as other requirements are met (fatigue/morale, port check). This feature is useful for maps where submarines are the only ships being sortied (Orel), or if submarines are used to tank hits (3-2-A).
-
-* *Valid values: `True` to enable SubmarineSwitch, `False` to disable*
 
 **CheckFatigue** &mdash; Define whether or not kancolle-auto should check fatigue/morale of your ships before sortieing. If your ships are moderately fatigued (orange sadface) kancolle-auto will wait 12 minutes before attempting to sortie again. If your ships are heavily fatigued (red sadface) kancolle-auto will wait 24 minutes before attempting to sortie again. If disabled, kancolle-auto will disregard fleet morale when sortieing.
 
@@ -152,6 +150,30 @@ The config file is split up into the following six sections:
 
 * *Valid values: `True` to enable pushing past last specified combat node, `False` to disable*
 
+## SubmarineSwitch
+
+**Enabled** &mdash; Define whether or not you want kancolle-auto to switch out any submarines in your fleet after repairs. If a submarine switch is successful, and your fleet is ready to sortie again, sortie will occur again immediately as long as other requirements are met (fatigue/morale, port check). This feature is useful for maps where submarines are the only ships being sortied (Orel), or if submarines are used to tank hits (3-2-A).
+
+* *Valid values: `True` to enable SubmarineSwitch, `False` to disable*
+
+**EnabledSubs** &mdash; Specify which submarine(s) should be included in the submarine switch rotation, delimited by commas.
+
+* *Valid values: `all`, `i-8`, `i-19`, `i-26`, `i-58`, `i-168`, `maruyu`, `ro-500`, `u-511`; multiple values should be comma-separated*
+
+## LBAS
+
+**Enabled** &mdash; Define whether or not you want kancolle-auto to sortie with LBAS support. Used primarily for Events, although LBAS assets must be added for each event, map, and node.
+
+* *Valid values: `True` to enable LBAS, `False` to disable*
+
+**EnabledGroups** &mdash; Enabled air support groups for the sortie, delimited by commas. Note that groups on Air Defense mode should be considered Enabled, otherwise they will not be resupplied. Values should be 1, 2, or 3.
+
+* *Valid values: `1`, `2`, `3`; multiple values should be comma-separated*
+
+**Group1Nodes**, **Group2Nodes**, **Group3Nodes** &mdash; Specify the 2 nodes that each LBAS group should sortie to, delimited by commas. If they are on Air Defense or not sortieing, leave this blank.
+
+* *Example: `_node_lbas_E-2-O_1, _node_lbas_E-2-O_2` which means that this particular LBAS Group will sortie to Event map 2's O node for its first and second sortie. Please note that their corresponding images `_node_lbas_E-2-O_1.png` and `_node_lbas_E-2-O_2.png` must be generated and present for kancolle-auto to use*
+
 ## Quests
 
 **Enabled** &mdash; Define whether or not you want kancolle-auto to automatically check and complete quests.
@@ -160,7 +182,7 @@ The config file is split up into the following six sections:
 
 **Quests** &mdash; Define a list of quests you would like kancolle-auto to check. Please see the list of valid values below to see which quests are supported. Please refer to the [Wikia Quest page](http://kancolle.wikia.com/wiki/Quests) to see which quest ID is which.
 
-* *Valid values: `bd1`, `bd2`, `bd3`, `bd4`, `bd5`, `bd6`, `bd7`, `bd8`, `bw1`, `bw2`, `bw3`, `bw4`, `bw5`, `bw6`, `bw7`, `bw10`, `c2`, `c3`, `c4`, `c8`, `d2`, `d3`, `d4`, `d9`, `d11`; multiple values can be comma-separated*
+* *Valid values: `bd1`, `bd2`, `bd3`, `bd4`, `bd5`, `bd6`, `bd7`, `bd8`, `bw1`, `bw2`, `bw3`, `bw4`, `bw5`, `bw6`, `bw7`, `bw10`, `c2`, `c3`, `c4`, `c8`, `d2`, `d3`, `d4`, `d9`, `d11`; multiple values should be comma-separated*
 * *Example: `bd1, bd2, bd3, bd4, bd5, bd6, bd8, bw1, bw2, bw3, bw4, bw5, c2, c3, c4, c8, d2, d3, d4, d9, d11, e3, e4` is the default value, which is a list of the most generic quests*
 
 **CheckSchedule** &mdash; Define how often you want kancolle-auto to check the Quests page. Setting this to `1` will cause kancolle-auto to check quests after every sortie or expedition. Certain quests will make kancolle-do this already. Quests are checked after every PvP sortie.

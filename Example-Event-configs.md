@@ -124,6 +124,75 @@ MedalStop = False
 LastNodePush: False
 ```
 
+#### 2016 Fall - E-5 Node Unlock
+
+```
+[Expeditions]
+Enabled: True
+Fleet2: 
+Fleet3: 9998
+Fleet4: 
+
+[Combat]
+Enabled: True
+FleetComp: 2
+Area: E
+Subarea: 2-2
+CombinedFleet: True
+Nodes: 6
+NodeSelects: _node_E-5-H
+Formations: combinedfleet_1, combinedfleet_3, combinedfleet_4, combinedfleet_4, combinedfleet_3, combinedfleet_4
+NightBattles: False, False, False, False, False, True
+RetreatLimit: 2
+RepairLimit: 0
+RepairTimeLimit: 0030
+CheckFatigue = False
+PortCheck = True
+MedalStop = False
+LastNodePush: False
+
+[LBAS]
+Enabled: True
+EnabledGroups: 1, 2, 3
+Group1Nodes: 
+Group2Nodes: _node_lbas_E-5-A_1, _node_lbas_E-5-A_2
+Group3Nodes: _node_lbas_E-5-A_1, _node_lbas_E-5-A_2
+```
+
+#### 2016 Fall - E-5
+```
+[Expeditions]
+Enabled: True
+Fleet2: 
+Fleet3: 9999
+Fleet4: 38
+
+[Combat]
+Enabled: True
+FleetComp: 2
+Area: E
+Subarea: 2-2
+CombinedFleet: True
+Nodes: 5
+NodeSelects:
+Formations: combinedfleet_4, combinedfleet_3, combinedfleet_4, combinedfleet_3, combinedfleet_4
+NightBattles: False, False, False, False, True
+RetreatLimit: 2
+RepairLimit: 0
+RepairTimeLimit: 0030
+CheckFatigue = False
+PortCheck = True
+MedalStop = False
+LastNodePush: False
+
+[LBAS]
+Enabled: True
+EnabledGroups: 1, 2, 3
+Group1Nodes: 
+Group2Nodes: _node_lbas_E-5-T_1, _node_lbas_E-5-T_2
+Group3Nodes: _node_lbas_E-5-O_1, _node_lbas_E-5-O_2
+```
+
 ---
 
 ## Previous Events

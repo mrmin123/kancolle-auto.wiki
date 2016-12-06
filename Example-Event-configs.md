@@ -13,9 +13,11 @@
 > * [2016 Winter](/mrmin123/kancolle-auto/wiki/Example-Event-configs#2016-winter)
 >    * [E-3 Boss Chipping](/mrmin123/kancolle-auto/wiki/Example-Event-configs#e-3-boss-chipping)
 
-## 2016 Fall
+## Latest Event
 
-#### E-2 Boss Farm
+### 2016 Fall
+
+#### 2016 Fall - E-2
 
 ```
 [Combat]
@@ -44,7 +46,7 @@ Group2Nodes:
 Group3Nodes:
 ```
 
-#### E-3 Boss Farm
+#### 2016 Fall - E-3
 
 ```
 [Expeditions]
@@ -72,7 +74,7 @@ MedalStop = False
 LastNodePush: False
 ```
 
-#### E-4 TP Phase
+#### 2016 Fall - E-4 TP Phase
 
 ```
 [Combat]
@@ -94,7 +96,7 @@ MedalStop = False
 LastNodePush: False
 ```
 
-#### E-4 HP Phase
+#### 2016 Fall - E-4
 
 ```
 [Expeditions]
@@ -122,9 +124,15 @@ MedalStop = False
 LastNodePush: False
 ```
 
-## 2016 Summer
+---
 
-#### E-1 Boss Farm
+## Previous Events
+
+Please note that previous event configs may have old and deprecated configs no longer compatible with the current version of kancolle-auto.
+
+### 2016 Summer
+
+#### 2016 Summer - E-1
 
 ```
 [Combat]
@@ -147,7 +155,7 @@ MedalStop = False
 LastNodePush: False
 ```
 
-#### E-2 Boss Farm
+#### 2016 Summer - E-2
 
 ```
 [Combat]
@@ -169,7 +177,6 @@ PortCheck: True
 MedalStop: False
 LastNodePush: False
 
-
 [LBAS]
 Enabled: True
 EnabledGroups: 1
@@ -178,7 +185,8 @@ Group2Nodes:
 Group3Nodes:
 ```
 
-#### E-4 Node I Farm
+#### 2016 Summer - E-4 Node I
+
 ```
 [Combat]
 Enabled: True
@@ -199,7 +207,6 @@ PortCheck: True
 MedalStop: False
 LastNodePush: False
 
-
 [LBAS]
 Enabled: True
 EnabledGroups: 1, 2, 3
@@ -208,7 +215,7 @@ Group2Nodes: _node_lbas_E-4-I_1, _node_lbas_E-4-I_2
 Group3Nodes:
 ```
 
-#### E-4 Boss Chipping/LD
+#### 2016 Summer - E-4
 
 ```
 [Expeditions]
@@ -216,7 +223,6 @@ Enabled: True
 Fleet2: 
 Fleet3: 9999
 Fleet4: 
-
 
 [Combat]
 Enabled: True
@@ -237,7 +243,6 @@ PortCheck: True
 MedalStop: False
 LastNodePush: False
 
-
 [LBAS]
 Enabled: True
 EnabledGroups: 1, 2, 3
@@ -246,9 +251,10 @@ Group2Nodes: _node_lbas_E-4-I_1, _node_lbas_E-4-I_2
 Group3Nodes: _node_lbas_E-4-M_1, _node_lbas_E-4-Q_1
 ```
 
-## 2016 Spring
 
-#### E-2 Node F Farm
+### 2016 Spring
+
+#### 2016 Spring - E-2 Node F
 
 ```
 [Combat]
@@ -270,7 +276,7 @@ PortCheck = True
 MedalStop = False
 ```
 
-#### E-3 Node D and F Farm
+#### 2016 Spring - E-3 Node D and F
 
 ```
 [Combat]
@@ -292,7 +298,7 @@ PortCheck = True
 MedalStop = False
 ```
 
-#### E-7 Node D Farm
+#### 2016 Spring - E-7 Node D
 ```
 [Combat]
 Enabled: True
@@ -314,9 +320,9 @@ MedalStop = False
 ```
 
 
-## 2016 Winter
+### 2016 Winter
 
-#### E-3 Boss Chipping
+#### 2016 Winter - E-3
 
 ```
 [Combat]

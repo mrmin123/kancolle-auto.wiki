@@ -1,4 +1,4 @@
-#### 2016-12-05
+#### 2016-12-05 ([release r6](https://github.com/mrmin123/kancolle-auto/releases/tag/6))
 * Revise submarine switch module to support more granular choice of submarines
 * Revise FCF logic to better support ship drops before FCF screen check
 

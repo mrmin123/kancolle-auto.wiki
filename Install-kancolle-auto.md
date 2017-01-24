@@ -20,7 +20,7 @@ You may need to install Tesseract manually if you are on a Unix environment. Nec
   * Windows: From the command prompt: `java -jar <path_to_sikuli>\sikulix.jar -r <path_to_kancolle_auto>\kancolle_auto.sikuli` (replacing `<path_to_sikuli>` and `<path_to_kancolle_auto>` with the correct directories for your installs)
   * Unix: From the terminal: `java -jar <path_to_sikuli/sikulix.jar -r <path_to_kancolle_auto>/kancolle_auto.sikuli` (replacing `<path_to_sikuli>` and `<path_to_kancolle_auto>` with the correct directories for your installs)
 
-### Tips and Tricks
+## Tips and Tricks
 1. You can create a batch/bash file to launch kancolle_auto with ease
     * For Windows: 
         ```

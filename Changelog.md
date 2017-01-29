@@ -1,3 +1,6 @@
+#### 2017-01-28
+* Bugfix for crash when kancolle-auto's repair module encounters a completely filled repair screen (thanks to @waicool20)
+
 #### 2017-01-23
 * Bugfix for crash when kancolle-auto is started only with PvP module enabled (thanks to @waicool20)
 

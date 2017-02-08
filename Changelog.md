@@ -1,3 +1,8 @@
+#### 2017-02-07 ([Release 7.1](https://github.com/mrmin123/kancolle-auto/releases/tag/7.1))
+* Improvements to repair and submarine switch modules (thanks to @waicool20)
+* Further modifications to combat module
+* Minor updates and code cleanup
+
 #### 2017-01-28
 * Bugfix for crash when kancolle-auto's repair module encounters a completely filled repair screen (thanks to @waicool20)
 

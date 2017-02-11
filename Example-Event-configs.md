@@ -20,6 +20,43 @@
 
 ## Latest Event
 
+### 2017 Winter
+
+#### 2017 Winter - E-1 TP Phase
+
+```
+[Combat]
+Enabled: True
+FleetComp: 2
+Area: E
+Subarea: 1-1
+CombinedFleet: False
+Nodes: 3
+NodeSelects:
+Formations: line_ahead, line_ahead, line_ahead
+NightBattles: False, False, False
+RetreatLimit: 2
+RepairLimit: 1
+RepairTimeLimit: 0030
+CheckFatigue = True
+PortCheck = True
+MedalStop = False
+LastNodePush: True
+
+[LBAS]
+Enabled: True
+EnabledGroups: 1
+Group1Nodes: _node_lbas_E-1-B_1, _node_lbas_E-2-I_1
+Group2Nodes:
+Group3Nodes:
+```
+
+---
+
+## Previous Events
+
+Please note that previous event configs may have old and deprecated configs no longer compatible with the current version of kancolle-auto.
+
 ### 2016 Fall
 
 #### 2016 Fall - E-2
@@ -197,12 +234,6 @@ Group1Nodes:
 Group2Nodes: _node_lbas_E-5-T_1, _node_lbas_E-5-T_2
 Group3Nodes: _node_lbas_E-5-O_1, _node_lbas_E-5-O_2
 ```
-
----
-
-## Previous Events
-
-Please note that previous event configs may have old and deprecated configs no longer compatible with the current version of kancolle-auto.
 
 ### 2016 Summer
 

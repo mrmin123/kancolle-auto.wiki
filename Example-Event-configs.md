@@ -1,6 +1,7 @@
 > #### Table of Contents
-> * Current Event (2017 Winter)
->    * [E-1 TP Phase](#e-1-tp-phase)
+> * Current Event
+>    * [2017 Winter](#2017-winter)
+>       * [E-1 TP Phase](#e-1-tp-phase)
 > * Previous Events
 >    * [2016 Fall](/mrmin123/kancolle-auto/wiki/Event-2016-Fall-config)
 >    * [2016 Summer](/mrmin123/kancolle-auto/wiki/Event-2016-Summer-configs)

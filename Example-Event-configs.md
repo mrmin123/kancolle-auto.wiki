@@ -7,7 +7,7 @@
 >    * [2016 Spring](/mrmin123/kancolle-auto/wiki/Event-2016-Spring-configs)
 >    * [2016 Winter](/mrmin123/kancolle-auto/wiki/Event-2016-Winter-configs)
 
-## Current Event (2017 Winter)
+### Current Event (2017 Winter)
 
 #### E-1 TP Phase
 

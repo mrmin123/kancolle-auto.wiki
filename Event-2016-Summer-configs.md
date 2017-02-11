@@ -5,7 +5,7 @@ Please note that previous event configs may have old and deprecated configs no l
 > #### Table of Contents
 > * [E-1](#e-1)
 > * [E-2](#e-2)
-> * [E-4 Node I](#-e-4-node-i)
+> * [E-4 Node I](#e-4-node-i)
 > * [E-4](#e-4)
 
 #### E-1

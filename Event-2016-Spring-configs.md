@@ -1,6 +1,6 @@
-### 2016 Spring
+[**&laquo; Back to current Event configs**](/mrmin123/kancolle-auto/wiki/Event-configs)
 
-Please note that previous event configs may have old and deprecated configs no longer compatible with the current version of kancolle-auto.
+Please note that previous event configs may have old and deprecated configs no longer compatible with the current version of kancolle-auto. They are maintained here for historical and reference purposes.
 
 > #### Table of Contents
 > * [E-2 Node F](#e-2-node-f)

@@ -1,10 +1,9 @@
-> #### Table of Contents
-> * [2016 Winter](#2016-winter)
->    * [E-3](#e-3)
+### 2016 Winter
 
 Please note that previous event configs may have old and deprecated configs no longer compatible with the current version of kancolle-auto.
 
-### 2016 Winter
+> #### Table of Contents
+> * [E-3](#e-3)
 
 #### E-3
 

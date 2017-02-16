@@ -35,7 +35,7 @@ LastNodePush: True
 [LBAS]
 Enabled: True
 EnabledGroups: 1
-Group1Nodes: _node_lbas_E-1-B_1, _node_lbas_E-2-I_1
+Group1Nodes: _node_lbas_E-1-B_1, _node_lbas_E-1-I_1
 Group2Nodes:
 Group3Nodes:
 ```

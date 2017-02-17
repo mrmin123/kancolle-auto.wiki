@@ -3,6 +3,7 @@
 >    * [E-1](#e-1)
 >    * [E-2 Historical Route](#e-2-historical-route)
 >    * [E-2 Last Dance](#e-2-last-dance)
+>    * [E-3-Easy Boss Farm](#e-3-easy-boss-farm)
 > * Previous Events
 >    * [2016 Fall](/mrmin123/kancolle-auto/wiki/Event-2016-Fall-configs)
 >    * [2016 Summer](/mrmin123/kancolle-auto/wiki/Event-2016-Summer-configs)
@@ -108,4 +109,26 @@ EnabledGroups = 1
 Group1Nodes = _node_lbas_E-2-J_1, _node_lbas_E-2-M_1
 Group2Nodes = 
 Group3Nodes = 
+```
+
+#### E-3-Easy Boss Farm
+
+```
+[Combat]
+Enabled: True
+FleetComp: 2
+Area: E
+Subarea: 2-1
+CombinedFleet: True
+Nodes: 4
+NodeSelects: _node_E-3-W
+Formations: combinedfleet_4, combinedfleet_4, combinedfleet_3, combinedfleet_4
+NightBattles: False, False, False, False
+RetreatLimit: 2
+RepairLimit: 1
+RepairTimeLimit: 0030
+CheckFatigue = False
+PortCheck = True
+MedalStop = False
+LastNodePush: False
 ```

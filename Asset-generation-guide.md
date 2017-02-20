@@ -6,6 +6,7 @@
 >    * [Node select assets](#node-select-assets)
 >    * [LBAS node assets](#lbas-node-assets)
 > * [Submarine switch assets](#submarine-switch-assets)
+> * [Using `debug_find()`](#using-debug-find)
 
 ## General guidelines
 **All image assets should be generated and saved as PNG-24 lossless.**
@@ -114,3 +115,25 @@ Examples:
 Images should be named using the following nomenclature and placed in the `combat.sikuli` folder:
 * `fleetcomp_shiplist_submarine_[sub name].png`
    * Examples: `fleetcomp_shiplist_submarine_i-26.png`, `fleetcomp_shiplist_submarine_i-19-kai.png`
+
+## Using `debug_find()`
+Sometimes it is very useful to test if your image and similarity settings work properly (similarity % needs to be low enough to match under different conditions, but high enough to not return false matches). Enter the `debug_find()` global function. This function can be used by un-commenting the call to it in `kancolle_auto.py`:
+
+```python
+# initialize kancolle_auto
+# debug_find('dmg_critical.png', 'Chrome', 0.75)  # For debugging purposes only!
+while True:
+```
+to 
+```python
+# initialize kancolle_auto
+debug_find('dmg_critical.png', 'Chrome', 0.75)  # For debugging purposes only!
+while True:
+```
+The three arguments to `debug_find()` are:
+
+1. The full image asset name, including file extension, that you want to test
+2. The name of the browser/program you have Kantai Collection running in
+3. (Optional; defaults to kancolle-auto's default of `0.8`) Custom similarity %
+
+Use this function by modifying the call as needed then running kancolle-auto as normal with your Kantai Collection game screen displaying the screen you want to test matches against. `debug_find()` will loop through all matches with the specified parameters, print their location, dimensions, and match % on the console, and move the mouse over every match, before exiting. If there are no matches found, it will report that no matches were found before exiting.

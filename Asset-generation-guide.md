@@ -6,7 +6,7 @@
 >    * [Node select assets](#node-select-assets)
 >    * [LBAS node assets](#lbas-node-assets)
 > * [Submarine switch assets](#submarine-switch-assets)
-> * [Using `debug_find()`](#using-debug-find)
+> * [Using `debug_find()`](#using-debug_find)
 
 ## General guidelines
 **All image assets should be generated and saved as PNG-24 lossless.**

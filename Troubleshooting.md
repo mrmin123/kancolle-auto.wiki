@@ -31,3 +31,5 @@ Possible reasons for the transient crashes:
 * I tried to make the sleeps and delays as flexible as possible, but if Kancolle takes too long in certain screen transitions due to slow internet connections/unresponsive Kancolle servers/etc. the script might fail as a result.
 
 If you suspect that your crashes are caused by any of the above, try increasing the `SleepModifier` parameter in `config.ini` to `1` or `2`.
+
+To help debug, run Sikuli with the `-d 3` flag (for debug level 3) which will print verbose logs to the console. Sometimes verbose console logs can help identify the issue when creating a ticket on the issue tracker.

@@ -20,22 +20,21 @@
 
 ## Features
 * **Expedition module** &mdash; automate expeditions
-  * Supports expeditions 1 ~ 32 and 35 ~ 40
+  * Supports expeditions 1 ~ 40, as well as Event Node and Boss support expeditions
   * Supports cold starts
     * If an expedition fleet has already come back on script start, kancolle-auto will resolve it
     * If an expedition was sent out prior to script start, kancolle-auto will determine how much time is remaining in the expedition
 * **Schedule Sleep module** &mdash; automate script pauses
-  * Supports expeditions 1 ~ 32 and 35 ~ 40
   * Allows for user to specify when kancolle-auto should sleep/not play the game: when, and how long
   * Useful for not sending too many expeditions in a single day (doing so results in frequent catbombs)
 * **PvP module** &mdash; automate PvPs
   * Automatically conducts PvP after PvP (and Quests) reset
   * Allows for user to specify which fleet to use for PvPs, if used in conjunction with a different fleet comp in the Combat module
 * **Combat module** &mdash; automate sorties, repairs, fleet composition switching, and submarine switching
-  * Supports automatic sortie to all maps up to 6-1, including Extra Operations, and Events (requires update every Event)
+  * Supports automatic sortie to all maps up to 6-4, including Extra Operations and Events (requires update every Event)
   * Allows for user to specify which fleet to use for sortieing, if used in conjunction with a different fleet comp in the PvP module (unless sortieing to a Combined Fleet map)
   * Supports Combined Fleet sorties in Events, including FCF retreats
-  * Allows for user to specify node selections (user-generated content is required)
+  * Allows for user to specify node selections
   * Allows for user to specify the number of combat nodes, formation for each node, and whether or not to engage in night battle for each node
   * Allows for user to specify damage thresholds for both retreat and repair &mdash; kancolle-auto will automatically retreat if a ship is at or below damage threshold, and automatically repair ships if they are at or below the damage threshold
   * Allows for user-specified repair length limit &mdash; kancolle-auto will use a bucket to repair the ship if its repair time is above this limit
@@ -43,7 +42,7 @@
   * Supports ability to automatically swap out submarines being repaired from your main fleet, allowing for uninterrupted sortieing
   * Allows for user to specify whether or not to sortie when port is full &mdash; kancolle-auto can wait for ship slots to open up before sortieing; useful for farming specific drops
 * **Quests module** &mdash; automate quests
-  * Supports quests bd1, bd2, bd3, bd4, bd5, bd6, bd7, bd8, bw1, bw2, bw3, bw4, bw5, bw6, bw7, bw10, c2, c3, c4, c8, d2, d3, d4, d9, and d11
+  * Supports quests bd1, bd2, bd3, bd4, bd5, bd6, bd7, bd8, bw1, bw2, bw3, bw4, bw5, bw6, bw7, bw8, bw9, bw10, c2, c3, c4, c8, d2, d3, d4, d9, d11, e3, and e4
   * Module resets and rechecks quests at 5AM JST (daily quest reset time)
   * Module can recognize which quests are already enabled on script start
   * Module can toggle on and off PvP and Sortie quests, based on what it's doing next
@@ -51,10 +50,10 @@
 * Ability to enable just the desired modules
 * **Catbomb recovery** &mdash; if a catbomb is encountered and a compatible browser/viewer is being used, kancolle-auto can refresh kancolle to start its automated actions again
 * **Random variations** to hopefully make the tool more difficult to detect
-  * Random mouse click locations on all buttons and screens
-  * Random traversal of menus
-  * Random mouse resting locations
-  * All sleep/wait timers are pseudo-random
+  * Randomized mouse click locations on all buttons and screens
+  * Randomized traversal of menus
+  * Randomized mouse resting locations
+  * All sleep/wait timers are also randomized
 * Separate `config.ini` file that contains all user variables for easier configuration and backup of configurations
 * If using sikuli-script, the console will display feedback and timers to indicate when the next automated action will occur. The user can interact with kancolle during this time to set quests, do development/construction/modernization, re-organize fleets, and more
 

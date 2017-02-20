@@ -1,5 +1,5 @@
 ## General Guidelines
-All image assets should be generated and saved as PNG-24 lossless.
+**All image assets should be generated and saved as PNG-24 lossless.**
 
 In general, when kancolle-auto finds a match on-screen, it is designed to click in a random (x,y) coordinate within the match itself. This means that if you generate an image for kancolle-auto to match and click on, the entirety of that image must be clickable in-game. Any portion of the generated image that does not act as a clickable location in-game will lead to sporadic failures downstream.
 
@@ -7,7 +7,7 @@ Examples:
 
 | Good | Bad (w/ caveat) |
 | :---: | :---: |
-| ![menu_main_sortie.png](https://github.com/mrmin123/kancolle-auto/blob/master/kancolle_auto.sikuli/menu_main_sortie.png) | ![https://github.com/mrmin123/kancolle-auto/blob/master/kancolle_auto.sikuli/combat.sikuli/2017-01-winter/_node_E-2-E.png](https://github.com/mrmin123/kancolle-auto/blob/master/kancolle_auto.sikuli/combat.sikuli/2017-01-winter/_node_E-2-E.png) |
+| ![menu_main_sortie.png](/mrmin123/kancolle-auto/blob/master/kancolle_auto.sikuli/menu_main_sortie.png) | ![_node_E-2-E.png](/mrmin123/kancolle-auto/blob/master/kancolle_auto.sikuli/combat.sikuli/2017-01-winter/_node_E-2-E.png) |
 | Every part of this image is a button in-game | Only the center circle of this image is a valid button in-game! As-is, this is unusable! |
 
 The caveat for the above bad example is that we would specify a smaller valid clickzone for this image within kancolle-auto (see below).
@@ -24,11 +24,56 @@ Taking all of the above into consideration, this generally means that the horizo
 
 Examples:
 
-| 2016 Spring | 2016 Fall | 2017 Winter |
+| ![_event_panel_1-4.png](/mrmin123/kancolle-auto/blob/master/kancolle_auto.sikuli/combat.sikuli/2016-02-spring/_event_panel_1-4.png) | ![_event_panel_2-1.png](/mrmin123/kancolle-auto/blob/master/kancolle_auto.sikuli/combat.sikuli/2016-04-fall/_event_panel_2-1.png) | ![_event_panel_1-2.png](/mrmin123/kancolle-auto/blob/master/kancolle_auto.sikuli/combat.sikuli/2017-01-winter/_event_panel_1-2.png) |
 | :---: | :---: | :---: |
-| ![_event_panel_1-4.png](https://github.com/mrmin123/kancolle-auto/blob/master/kancolle_auto.sikuli/combat.sikuli/2016-02-spring/_event_panel_1-4.png) | ![_event_panel_2-1.png](https://github.com/mrmin123/kancolle-auto/blob/master/kancolle_auto.sikuli/combat.sikuli/2016-04-fall/_event_panel_2-1.png) | ![_event_panel_1-2.png](https://github.com/mrmin123/kancolle-auto/blob/master/kancolle_auto.sikuli/combat.sikuli/2017-01-winter/_event_panel_1-2.png) |
+| `_event_panel_1-4.png` | `_event_panel_2-1.png` | `_event_panel_1-2.png` |
 | 1-4 (E-4) | 2-1 (E-4) | 1-2 (E-2) |
 
+Images should be named using the following nomenclature and placed in the `combat.sikuli` folder:
+* Standard worlds: `combat_panel_[world#]-[map# in world].png`
+   * Examples: `combat_panel_1-6.png`, `combat_panel_2-3.png`
+* Event worlds: `_event_panel_[event screen#]-[map# in screen].png`
+   * Examples: `_event_panel_1-4.png`, `combat_panel_2-1.png`
+   * Note that if the panel is for E-6, but the first screen had E-1 ~ E-3, the second screen has E-4 ~ E-5, and the third screen has E-6, the image should be named `_event_panel_3-1.png` as it is the third screen (3)'s first panel (1).
+
 ## Node select and LBAS node assets
+When clicking on nodes, whether it is for node selection or LBAS assignment, kancolle-auto is designed to click on the center 10 pixel by 10 pixel area of the matched area. Programmatically, it means that the click location is randomly generated from the area that extends 5 pixels up, 5 pixels right, 5 pixels down, and 5 pixels left from the center pixel of the matched area.
+
+The generated asset itself should be 70px by 70px large. The extra padding is provided so that kancolle-auto can select the right node based off of the node's surroundings.
+
+### Node select assets
+For node selection images, the screenshot should be captured when the blue radiating ring is at its smallest possible or not visible. Any incidental graphics such as the fleet icon's speech bubble should also be captured. Circular nodes should be in the complete center, 25 pixels from every edge. Air battle nodes are more difficult to align, so they should be aligned to the most recent previous Event's assets.
+
+Examples:
+
+| ![_node_E-2-E.png](/mrmin123/kancolle-auto/blob/master/kancolle_auto.sikuli/combat.sikuli/2017-01-winter/_node_E-2-E.png) | ![_node_E-3-V.png](/mrmin123/kancolle-auto/blob/master/kancolle_auto.sikuli/combat.sikuli/2017-01-winter/_node_E-3-V.png) | ![_node_E-2-K.png](/mrmin123/kancolle-auto/blob/master/kancolle_auto.sikuli/combat.sikuli/2016-04-fall/_node_E-2-K.png) |
+| :---: | :---: | :---: |
+| `_node_E-2-E.png` | `_node_E-3-V.png` | `_node_E-2-K.png` |
+| Aligned circular node | Aligned air battle node | Not aligned, but showing incidental graphics |
+
+Images should be named using the following nomenclature and placed in the `combat.sikuli` folder:
+* Standard worlds: `node_[world#]-[map# in world]-[node].png`
+   * Examples: `node_4-5-C.png`, `node_4-5-E.png`
+* Event worlds: `_event_panel_[event screen#]-[map# in screen][_cleared].png`
+   * Examples: `_node_E-2-E.png`, `_node_E-3-V.png`
+   * Note that if the panel is for E-6, but the first screen had E-1 ~ E-3, the second screen has E-4 ~ E-5, and the third screen has E-6, the image should be named `_event_panel_3-1.png` as it is the third screen (3)'s first panel (1).
+
+
+### LBAS node assets
+For LBAS assignment images, two assets should be created: one with no reticle on it, and another with the first reticle on it. Nodes should be aligned just like node select assets. Boss nodes, like air battle nodes, should be aligned off to the most recent previous Event's assets.
+
+Examples:
+
+| ![_node_lbas_E-1-I_1.png](/mrmin123/kancolle-auto/blob/master/kancolle_auto.sikuli/combat.sikuli/2017-01-winter/_node_lbas_E-1-I_1.png) | ![_node_lbas_E-1-I_2.png](/mrmin123/kancolle-auto/blob/master/kancolle_auto.sikuli/combat.sikuli/2017-01-winter/_node_lbas_E-1-I_2.png) | ![_node_lbas_E-1-I_1_cleared.png](/mrmin123/kancolle-auto/blob/master/kancolle_auto.sikuli/combat.sikuli/2017-01-winter/_node_lbas_E-1-I_1_cleared.png) | ![_node_lbas_E-1-I_2_cleared.png](/mrmin123/kancolle-auto/blob/master/kancolle_auto.sikuli/combat.sikuli/2017-01-winter/_node_lbas_E-1-I_2_cleared.png) | ![_node_lbas_E-2-M_1.png](/mrmin123/kancolle-auto/blob/master/kancolle_auto.sikuli/combat.sikuli/2017-01-winter/_node_lbas_E-2-M_1.png) | ![_node_lbas_E-2-M_2.png](/mrmin123/kancolle-auto/blob/master/kancolle_auto.sikuli/combat.sikuli/2017-01-winter/_node_lbas_E-2-M_2.png) |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| `_node_lbas_E-1-I_1.png` | `_node_lbas_E-1-I_2.png` | `_node_lbas_E-1-I_1_cleared.png` | `_node_lbas_E-1-I_2_cleared.png` | `_node_lbas_E-2-M_1.png` | `_node_lbas_E-2-M_2.png` |
+| Aligned node with no LBAS assignment | Aligned node with first LBAS assignment | Same node, post-clear, with no LBAS assignment | Same node, post-clear, with first LBAS assignment | Aligned boss node with no LBAS assignment | Aligned boss node with first LBAS assignment |
+
+Images should be named using the following nomenclature and placed in the `combat.sikuli` folder:
+* Standard worlds: `node_lbas_[world#]-[map# in world]-[node][_1/_2].png`
+   * Examples: `node_4-5-C.png`, `node_4-5-E.png`
+* Event worlds: `_event_panel_[event screen#]-[map# in screen][_cleared][_1/_2].png`
+   * Examples: `_node_lbas_E-1-I_1.png`, `_node_lbas_E-1-I_cleared_2.png`
+   * Note that if the panel is for E-6, but the first screen had E-1 ~ E-3, the second screen has E-4 ~ E-5, and the third screen has E-6, the image should be named `_event_panel_3-1.png` as it is the third screen (3)'s first panel (1).
 
 ## Submarine switch assets

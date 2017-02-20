@@ -1,5 +1,6 @@
 > #### Table of Contents
 > * [General guidelines](#general-guidelines)
+> * [Expedition assets](#expedition-assets)
 > * [Sortie panel assets](#sortie-panel-assets)
 > * [Node select and LBAS node assets](#node-select-and-lbas-node-assets)
 >    * [Node select assets](#node-select-assets)
@@ -9,7 +10,7 @@
 ## General guidelines
 **All image assets should be generated and saved as PNG-24 lossless.**
 
-In general, when kancolle-auto finds a match on-screen, it is designed to click in a random (x,y) coordinate within the match itself. This means that if you generate an image for kancolle-auto to match and click on, the entirety of that image must be clickable in-game. Any portion of the generated image that does not act as a clickable location in-game will lead to sporadic failures downstream.
+In general, when kancolle-auto finds a match on-screen, it is designed to click in a random (x,y) coordinate within the match itself. This means that if you generate an image for kancolle-auto to match and click on, the entirety of that image must be clickable in-game. Any portion of the generated image that does not act as a clickable location in-game will lead to sporadic failures downstream. This is obviously not an issue if you are image matching just for the presence of a match, not to interact with it.
 
 Examples:
 
@@ -19,6 +20,9 @@ Examples:
 | Every part of this image is a button in-game | Only the center circle of this image is a valid button in-game! As-is, this is unusable! |
 
 The caveat for the above bad example is that we would specify a smaller valid clickzone for this image within kancolle-auto (see below).
+
+## Expedition assets
+WIP
 
 ## Sortie panel assets
 The 'sortie panel' is the big image/panel you press to select which world or event you'd like sortie to. When generating these images the primary thing to keep in mind is how the sortie panel could change as the player progresses through the level:

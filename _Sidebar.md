@@ -6,6 +6,8 @@
     * [Event configs](/mrmin123/kancolle-auto/wiki/Event-configs)
   3. [Setup kancolle](/mrmin123/kancolle-auto/wiki/Setup-kancolle)
 * [Troubleshooting](/mrmin123/kancolle-auto/wiki/Troubleshooting)
+* [**Contributing**](/mrmin123/kancolle-auto/wiki/Contributing)
+  * [Asset generation guide](/mrmin123/kancolle-auto/wiki/Asset-generation-guide)
 
 ***
 

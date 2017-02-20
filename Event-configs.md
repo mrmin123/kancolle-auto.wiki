@@ -4,6 +4,7 @@
 >    * [E-2 Historical Route](#e-2-historical-route)
 >    * [E-2 Last Dance](#e-2-last-dance)
 >    * [E-3-Easy Boss Farm](#e-3-easy-boss-farm)
+>    * [E-3 Last Dance](#e-3-last-dance)
 > * Previous Events
 >    * [2016 Fall](/mrmin123/kancolle-auto/wiki/Event-2016-Fall-configs)
 >    * [2016 Summer](/mrmin123/kancolle-auto/wiki/Event-2016-Summer-configs)
@@ -131,4 +132,39 @@ CheckFatigue = False
 PortCheck = True
 MedalStop = False
 LastNodePush: False
+```
+
+#### E-3 Last Dance
+
+```
+[Expeditions]
+Enabled = True
+Fleet2 = 
+Fleet3 = 9999
+Fleet4 = 
+
+[Combat]
+Enabled: True
+FleetComp: 2
+Area: E
+Subarea: 2-1
+CombinedFleet: True
+Nodes: 4
+NodeSelects: _node_E-3-W
+Formations: combinedfleet_4, combinedfleet_4, combinedfleet_3, combinedfleet_4
+NightBattles: False, False, False, True
+RetreatLimit: 2
+RepairLimit: 1
+RepairTimeLimit: 0
+CheckFatigue = True
+PortCheck = True
+MedalStop = False
+LastNodePush: False
+
+[LBAS]
+Enabled = True
+EnabledGroups = 1, 2
+Group1Nodes = _node_lbas_E-3-U_1, _node_lbas_E-3-U_2
+Group2Nodes = _node_lbas_E-3-U_1, _node_lbas_E-3-U_2
+Group3Nodes = 
 ```

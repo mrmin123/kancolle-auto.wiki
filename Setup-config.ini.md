@@ -15,7 +15,7 @@ The config file is split up into the following six sections:
 ## General
 **Program** &mdash; The program/window name of your Kancolle container. Make this string match the name of your Kancolle window as close as possible. If you're playing within a browser, the browser name should suffice, unless you have multiple windows of the same browser window open. If you're using another Viewer program, input its name.
 
-* *Examples: `Google Chrome`, `Firefox`, `KanColleViewer!`, `KanColleTool Viewer`, `Electronic Observer`, etc*
+* *Examples: `Chrome`, `Firefox`, `KanColleViewer!`, `KanColleTool Viewer`, `Electronic Observer`, etc*
 
 **RecoveryMethod** &mdash; kancolle-auto will attempt to automatically refresh your Kancolle container if you encounter a catbomb. Five refresh methods are currently supported, and you should specify which method to be used depending on the viewer you use. *Browser* for all webbrowsers that uses F5 as a refresh page hotkey, *KC3* for KC3Kai on Google Chrome, *KCV* for KanColleViewer, *KCT* for KanColleTool, and *EO* for Electronic Observer. Please use *None* if you're not using any of these browsers, or program your own in.
 
@@ -156,9 +156,10 @@ The config file is split up into the following six sections:
 
 * *Valid values: `True` to enable SubmarineSwitch, `False` to disable*
 
-**EnabledSubs** &mdash; Specify which submarine(s) should be included in the submarine switch rotation, delimited by commas.
+**EnabledSubs** &mdash; Specify which submarine(s) (SSs) should be included in the submarine switch rotation, delimited by commas. Submarine aircraft carriers (SSVs) can be manually added to the inclusion list, but are incompatible with `all` as it overrides all other values and defaults to SSs only.
 
-* *Valid values: `all`, `i-8`, `i-19`, `i-26`, `i-58`, `i-168`, `maruyu`, `ro-500`, `u-511`; multiple values should be comma-separated*
+* *Valid SS values: `all`, `i-8`, `i-19`, `i-26`, `i-58`, `i-168`, `maruyu`, `ro-500`, `u-511`; multiple values should be comma-separated*
+* *Valid SSV values: `i-8-kai`, `i-13`, `i-14`, `i-19-kai`, `i-26-kai`, `i-58-kai`, `i-401`; multiple values should be comma-separated; can be used in conjunction with SS values above except for `all`*
 
 ## LBAS
 
@@ -182,7 +183,7 @@ The config file is split up into the following six sections:
 
 **Quests** &mdash; Define a list of quests you would like kancolle-auto to check. Please see the list of valid values below to see which quests are supported. Please refer to the [Wikia Quest page](http://kancolle.wikia.com/wiki/Quests) to see which quest ID is which.
 
-* *Valid values: `bd1`, `bd2`, `bd3`, `bd4`, `bd5`, `bd6`, `bd7`, `bd8`, `bw1`, `bw2`, `bw3`, `bw4`, `bw5`, `bw6`, `bw7`, `bw10`, `c2`, `c3`, `c4`, `c8`, `d2`, `d3`, `d4`, `d9`, `d11`; multiple values should be comma-separated*
+* *Valid values: `bd1`, `bd2`, `bd3`, `bd4`, `bd5`, `bd6`, `bd7`, `bd8`, `bw1`, `bw2`, `bw3`, `bw4`, `bw5`, `bw6`, `bw7`, `bw8`, `bw9`, `bw10`, `c2`, `c3`, `c4`, `c8`, `d2`, `d3`, `d4`, `d9`, `d11`, `e3`, `e4`; multiple values should be comma-separated*
 * *Example: `bd1, bd2, bd3, bd4, bd5, bd6, bd8, bw1, bw2, bw3, bw4, bw5, c2, c3, c4, c8, d2, d3, d4, d9, d11, e3, e4` is the default value, which is a list of the most generic quests*
 
 **CheckSchedule** &mdash; Define how often you want kancolle-auto to check the Quests page. Setting this to `1` will cause kancolle-auto to check quests after every sortie or expedition. Certain quests will make kancolle-do this already. Quests are checked after every PvP sortie.

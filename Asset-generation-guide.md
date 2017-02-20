@@ -62,9 +62,8 @@ Examples:
 Images should be named using the following nomenclature and placed in the `combat.sikuli` folder:
 * Standard worlds: `node_[world#]-[map# in world]-[node].png`
    * Examples: `node_4-5-C.png`, `node_4-5-E.png`
-* Event worlds: `_event_panel_[event screen#]-[map# in screen][_cleared].png`
+* Event worlds: `_node_E-[event map#]-[node][_cleared].png`
    * Examples: `_node_E-2-E.png`, `_node_E-3-V.png`
-   * Note that if the panel is for E-6, but the first screen had E-1 ~ E-3, the second screen has E-4 ~ E-5, and the third screen has E-6, the image should be named `_event_panel_3-1.png` as it is the third screen (3)'s first panel (1).
 
 
 ### LBAS node assets
@@ -79,9 +78,9 @@ Examples:
 
 Images should be named using the following nomenclature and placed in the `combat.sikuli` folder:
 * Standard worlds: `node_lbas_[world#]-[map# in world]-[node][_1/_2].png`
-   * Examples: `node_4-5-C.png`, `node_4-5-E.png`
-* Event worlds: `_event_panel_[event screen#]-[map# in screen][_cleared][_1/_2].png`
+   * Examples: `node_lbas_6-4-N_1.png`, `node_lbas_6-4-N_2.png`
+* Event worlds: `_node_lbas_E-[event map#]-[node][_cleared][_1/_2].png`
    * Examples: `_node_lbas_E-1-I_1.png`, `_node_lbas_E-1-I_cleared_2.png`
-   * Note that if the panel is for E-6, but the first screen had E-1 ~ E-3, the second screen has E-4 ~ E-5, and the third screen has E-6, the image should be named `_event_panel_3-1.png` as it is the third screen (3)'s first panel (1).
 
 ## Submarine switch assets
+WIP

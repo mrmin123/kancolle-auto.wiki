@@ -26,6 +26,17 @@ In general, expedition item assets should be 340px wide and 25px tall. Alignment
 
 The Event-specific expedition assets are a bit different as they do not contain the expedition # in the image since the expedition # changes every Event.
 
+Examples:
+
+| ![ensei_name_06.png](/mrmin123/kancolle-auto/blob/master/kancolle_auto.sikuli/expedition.sikuli/ensei_name_06.png) | ![ensei_name_38.png](/mrmin123/kancolle-auto/blob/master/kancolle_auto.sikuli/expedition.sikuli/ensei_name_38.png) |
+| :---: | :---: |
+| `ensei_name_06.png` | `ensei_name_38.png` |
+| Expedition 6 | Expedition 38 |
+
+Images should be named using the following nomenclature and placed in the `expedition.sikuli` folder:
+* `ensei_name_[expedition #, 0-padded to 2 digits].png`
+   * Examples: `ensei_name_06.png`, `ensei_name_38.png`
+
 ## Sortie panel assets
 The 'sortie panel' is the big image/panel you press to select which world or Event you'd like sortie to. When generating these images the primary thing to keep in mind is how the sortie panel could change as the player progresses through the level:
 

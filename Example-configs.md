@@ -21,8 +21,8 @@ Playing with KC3 on Chrome, in the PST timezone, with a semi-responsive kancolle
 
 ```
 [General]
-Program: Google Chrome
-RecoveryMethod: KC3
+Program = Google Chrome
+RecoveryMethod = KC3
 JSTOffset = 17
 SleepCycle = 20
 Paranoia = 3
@@ -35,7 +35,7 @@ Playing with Electronic Observer, in the PST timezone, with a more responsive ka
 ```
 [General]
 Program: Electronic Observer
-RecoveryMethod: EO
+RecoveryMethod = EO
 JSTOffset = 17
 SleepCycle = 10
 Paranoia = 1
@@ -74,10 +74,10 @@ Expeditions enabled, with fleet 2 assigned to expedition 2, fleet 3 assigned to 
 
 ```
 [Expeditions]
-Enabled: True
-Fleet2: 2
-Fleet3: 5
-Fleet4: 21
+Enabled = True
+Fleet2 = 2
+Fleet3 = 5
+Fleet4 = 21
 ```
 
 #### Example 2
@@ -86,10 +86,10 @@ Expeditions enabled, with fleet 3 assigned to expedition 2, and fleet 4 assigned
 
 ```
 [Expeditions]
-Enabled: True
-Fleet2:
-Fleet3: 2
-Fleet4: 38
+Enabled = True
+Fleet2 =
+Fleet3 = 2
+Fleet4 = 38
 ```
 
 ## PvP
@@ -100,8 +100,8 @@ PvP enabled, using fleet composition 1 (if Combat module is also enabled, and a 
 
 ```
 [PvP]
-Enabled: True
-FleetComp: 1
+Enabled = True
+FleetComp = 1
 ```
 
 #### Example 2
@@ -110,8 +110,8 @@ PvP enabled, fleet composition switcher disabled (will use whatever is in fleet 
 
 ```
 [PvP]
-Enabled: True
-FleetComp: 0
+Enabled = True
+FleetComp = 0
 ```
 
 ## Combat
@@ -122,26 +122,26 @@ Combat enabled, using fleet comp 2, sortieing to map 2-3, not with a combined fl
 
 ```
 [Combat]
-Enabled: True
-FleetComp: 2
-Area: 2
-Subarea: 3
-CombinedFleet: False
-Nodes: 5
-NodeSelects:
-Formations: line_ahead
-NightBattles: False
-RetreatLimit: 2
-RepairLimit: 1
-RepairTimeLimit: 0030
+Enabled = True
+FleetComp = 2
+Area = 2
+Subarea = 3
+CombinedFleet = False
+Nodes = 5
+NodeSelects =
+Formations = line_ahead
+NightBattles = False
+RetreatLimit = 2
+RepairLimit = 1
+RepairTimeLimit = 0030
 CheckFatigue = True
 PortCheck = False
 MedalStop = False
-LastNodePush: False
+LastNodePush = False
 
 [SubmarineSwitch]
-Enabled: True
-EnabledSubs: all
+Enabled = True
+EnabledSubs = all
 ```
 
 #### 3-2-A grind
@@ -150,44 +150,44 @@ Combat enabled, using fleet comp 2, sortieing to map 3-2, not with a combined fl
 
 ```
 [Combat]
-Enabled: True
-FleetComp: 2
-Area: 3
-Subarea: 2
-CombinedFleet: False
-Nodes: 1
-NodeSelects:
-Formations: line_ahead
-NightBattles: False
-RetreatLimit: 2
-RepairLimit: 1
-RepairTimeLimit: 0100
+Enabled = True
+FleetComp = 2
+Area = 3
+Subarea = 2
+CombinedFleet = False
+Nodes = 1
+NodeSelects =
+Formations = line_ahead
+NightBattles = False
+RetreatLimit = 2
+RepairLimit = 1
+RepairTimeLimit = 0100
 CheckFatigue = True
 PortCheck = True
 MedalStop = False
 LastNodePush: False
 
 [SubmarineSwitch]
-Enabled: True
-EnabledSubs: all
+Enabled = True
+EnabledSubs = all
 ```
 
 #### 1-5 Monthly
 
 ```
 [Combat]
-Enabled: True
-FleetComp: 2
-Area: 1
-Subarea: 5
-CombinedFleet: False
-Nodes: 4
-NodeSelects:
-Formations: line_abreast, line_abreast, line_abreast, line_abreast
-NightBattles: False, False, False, False
-RetreatLimit: 2
-RepairLimit: 1
-RepairTimeLimit: 0
+Enabled = True
+FleetComp = 2
+Area = 1
+Subarea = 5
+CombinedFleet = False
+Nodes = 4
+NodeSelects =
+Formations = line_abreast, line_abreast, line_abreast, line_abreast
+NightBattles = False, False, False, False
+RetreatLimit = 2
+RepairLimit = 1
+RepairTimeLimit = 0
 CheckFatigue = True
 PortCheck = False
 MedalStop = True
@@ -198,88 +198,88 @@ LastNodePush: False
 
 ```
 [Combat]
-Enabled: True
-FleetComp: 2
-Area: 1
-Subarea: 6
-CombinedFleet: False
-Nodes: 3
-NodeSelects:
-Formations: line_abreast, diamond, line_ahead
-NightBattles: False, False, False
-RetreatLimit: 2
-RepairLimit: 1
-RepairTimeLimit: 0
+Enabled = True
+FleetComp = 2
+Area = 1
+Subarea = 6
+CombinedFleet = False
+Nodes = 3
+NodeSelects =
+Formations = line_abreast, diamond, line_ahead
+NightBattles = False, False, False
+RetreatLimit = 2
+RepairLimit = 1
+RepairTimeLimit = 0
 CheckFatigue = True
 PortCheck = False
 MedalStop = False
-LastNodePush: True
+LastNodePush = True
 ```
 
 #### 2-5 Monthly - North route
 
 ```
 [Combat]
-Enabled: True
-FleetComp: 2
-Area: 2
-Subarea: 5
-CombinedFleet: False
-Nodes: 3
-NodeSelects:
-Formations: line_ahead, line_ahead, line_ahead
-NightBattles: False, False, True
-RetreatLimit: 2
-RepairLimit: 1
-RepairTimeLimit: 0
+Enabled = True
+FleetComp = 2
+Area = 2
+Subarea = 5
+CombinedFleet = False
+Nodes = 3
+NodeSelects =
+Formations = line_ahead, line_ahead, line_ahead
+NightBattles = False, False, True
+RetreatLimit = 2
+RepairLimit = 1
+RepairTimeLimit = 0
 CheckFatigue = True
 PortCheck = True
 MedalStop = True
-LastNodePush: False
+LastNodePush = False
 ```
 
 #### 3-5 Monthly - North route
 
 ```
 [Combat]
-Enabled: True
-FleetComp: 2
-Area: 3
-Subarea: 5
-CombinedFleet: False
-Nodes: 4
-NodeSelects:
-Formations: line_ahead, line_ahead, line_ahead, line_ahead
-NightBattles: False, False, False, True
-RetreatLimit: 2
-RepairLimit: 1
-RepairTimeLimit: 0
+Enabled = True
+FleetComp = 2
+Area = 3
+Subarea = 5
+CombinedFleet = False
+Nodes = 4
+NodeSelects =
+Formations = line_ahead, line_ahead, line_ahead, line_ahead
+NightBattles = False, False, False, True
+RetreatLimit = 2
+RepairLimit = 1
+RepairTimeLimit = 0
 CheckFatigue = True
 PortCheck = True
 MedalStop = True
-LastNodePush: False
+LastNodePush = False
 ```
 
 #### 4-5 Monthly - Middle route
 
 ```
 [Combat]
-Enabled: True
-FleetComp: 2
-Area: 4
-Subarea: 5
-CombinedFleet: False
-Nodes: 4
-NodeSelects: node_4-5-C
-Formations: line_ahead, line_abreast, line_ahead, line_ahead
-NightBattles: False, False, False, True
-RetreatLimit: 2
-RepairLimit: 1
-RepairTimeLimit: 0
+Enabled = True
+FleetComp = 2
+Area = 4
+Subarea = 5
+CombinedFleet = False
+Nodes = 4
+NodeSelects = node_4-5-C
+Formations = line_ahead, line_abreast, line_ahead, line_ahead
+NightBattles = False, False, False, True
+RetreatLimit = 2
+RepairLimit = 1
+RepairTimeLimit = 0
 CheckFatigue = True
 PortCheck = True
 MedalStop = True
-LastNodePush: False
+LastNodePush = False
 ```
 
 ## Quests
@@ -290,9 +290,9 @@ Quests enabled, generic list of quests enabled, check quests every 3 sorties/exp
 
 ```
 [Quests]
-Enabled: True
-Quests: bd1, bd2, bd3, bd4, bd5, bd6, bd8, bw1, bw2, bw3, bw4, bw5, c2, c3, c4, c8, d2, d3, d4, d9, d11, e3, e4
-CheckSchedule: 3
+Enabled = True
+Quests = bd1, bd2, bd3, bd4, bd5, bd6, bd8, bw1, bw2, bw3, bw4, bw5, c2, c3, c4, c8, d2, d3, d4, d9, d11, e3, e4
+CheckSchedule = 3
 ```
 
 #### Example 2
@@ -301,7 +301,7 @@ Quests enabled, hunting only submarines on map 1-5, check quests after every sor
 
 ```
 [Quests]
-Enabled: True
-Quests: bd1, bd2, bd3, bd5, bd6, bw1, bw3, bw4, bw10, c2, c3, c4, c8, d2, d3, d4, d9, d11, e3, e4
-CheckSchedule: 1
+Enabled = True
+Quests = bd1, bd2, bd3, bd5, bd6, bw1, bw3, bw4, bw10, c2, c3, c4, c8, d2, d3, d4, d9, d11, e3, e4
+CheckSchedule = 1
 ```

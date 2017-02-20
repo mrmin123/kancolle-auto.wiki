@@ -1,4 +1,12 @@
-## General Guidelines
+> #### Table of Contents
+> * [General guidelines](#general-guidelines)
+> * [Sortie panel assets](#sortie-panel-assets)
+> * [Node select and LBAS node assets](#node-select-and-lbas-node-assets)
+>    * [Node select assets](#node-select-assets)
+>    * [LBAS node assets](#lbas-node-assets)
+> * [Submarine switch assets](#submarine-switch-assets)
+
+## General guidelines
 **All image assets should be generated and saved as PNG-24 lossless.**
 
 In general, when kancolle-auto finds a match on-screen, it is designed to click in a random (x,y) coordinate within the match itself. This means that if you generate an image for kancolle-auto to match and click on, the entirety of that image must be clickable in-game. Any portion of the generated image that does not act as a clickable location in-game will lead to sporadic failures downstream.

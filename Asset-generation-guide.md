@@ -22,10 +22,12 @@ Examples:
 The caveat for the above bad example is that we would specify a smaller valid clickzone for this image within kancolle-auto (see below).
 
 ## Expedition assets
-WIP
+In general, expedition item assets should be 340px wide and 25px tall. Alignment becomes a bit arbitrary due to the nature of the fonts used, so it is recommended that new assets be aligned to previously generated assets with similar numbers/ranks.
+
+The Event-specific expedition assets are a bit different as they do not contain the expedition # in the image since the expedition # changes every Event.
 
 ## Sortie panel assets
-The 'sortie panel' is the big image/panel you press to select which world or event you'd like sortie to. When generating these images the primary thing to keep in mind is how the sortie panel could change as the player progresses through the level:
+The 'sortie panel' is the big image/panel you press to select which world or Event you'd like sortie to. When generating these images the primary thing to keep in mind is how the sortie panel could change as the player progresses through the level:
 
 1. Is there a TP/HP bar? This would disappear once the level is cleared and its display is variable as the player progresses through the map, thus the area where the TP/HP bar is should be excluded for maximum compatibility.
 2. Once the level is cleared, where would the S-rank medal go? The medals are variable and the S-rank medal is the largest, thus the area where the S-rank medal appears should be excluded for maximum compatibility.

@@ -137,3 +137,23 @@ The three arguments to `debug_find()` are:
 3. (Optional; defaults to kancolle-auto's default of `0.8`) Custom similarity %
 
 Use this function by modifying the call as needed then running kancolle-auto as normal with your Kantai Collection game screen displaying the screen you want to test matches against. `debug_find()` will loop through all matches with the specified parameters, print their location, dimensions, and match % on the console, and move the mouse over every match, before exiting. If there are no matches found, it will report that no matches were found before exiting.
+
+Sample function call:
+```python
+debug_find('fleetcomp_shiplist_submarine_i-8.png', 'Chrome', 0.95)
+```
+Sample output:
+```
+[log] App.focus:  [2160:Chrome]
+
+
++  Sikuli match object for 'fleetcomp_shiplist_submarine_i-8.png' in window 'Chrome'
++    with minimum similarity of 0.95:
+M[374,382 155x14]@S(S(0)[0,0 1600x900]) S:1.00 C:451,389 [-1 msec]
+M[374,354 155x14]@S(S(0)[0,0 1600x900]) S:1.00 C:451,361 [-1 msec]
+M[374,326 155x14]@S(S(0)[0,0 1600x900]) S:1.00 C:451,333 [-1 msec]
+M[374,298 155x14]@S(S(0)[0,0 1600x900]) S:0.99 C:451,305 [-1 msec]
+
+
+[info] Exit code: 0
+```

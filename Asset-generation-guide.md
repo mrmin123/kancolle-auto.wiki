@@ -49,12 +49,12 @@ Images should be named using the following nomenclature and placed in the `comba
    * Note that if the panel is for E-6, but the first screen had E-1 ~ E-3, the second screen has E-4 ~ E-5, and the third screen has E-6, the image should be named `_event_panel_3-1.png` as it is the third screen (3)'s first panel (1).
 
 ## Node select and LBAS node assets
-When clicking on nodes, whether it is for node selection or LBAS assignment, kancolle-auto is designed to click on the center 10 pixel by 10 pixel area of the matched area. Programmatically, it means that the click location is randomly generated from the area that extends 5 pixels up, 5 pixels right, 5 pixels down, and 5 pixels left from the center pixel of the matched area.
+When clicking on nodes, whether it is for node selection or LBAS assignment, kancolle-auto is designed to click on the center 10px by 10px area of the matched area. Programmatically, it means that the click location is randomly generated from the area that extends 5px up, 5px right, 5px down, and 5px left from the center pixel of the matched area.
 
 The generated asset itself should be 70px by 70px large. The extra padding is provided so that kancolle-auto can select the right node based off of the node's surroundings.
 
 ### Node select assets
-For node selection images, the screenshot should be captured when the blue radiating ring is at its smallest possible or not visible. Any incidental graphics such as the fleet icon's speech bubble should also be captured. Circular nodes should be in the complete center, 25 pixels from every edge. Air battle nodes are more difficult to align, so they should be aligned to the most recent previous Event's assets.
+For node selection images, the screenshot should be captured when the blue radiating ring is at its smallest possible or not visible. Any incidental graphics such as the fleet icon's speech bubble should also be captured. Circular nodes should be in the complete center, 25px from every edge. Air battle nodes are more difficult to align, so they should be aligned to the most recent previous Event's assets.
 
 Examples:
 
@@ -87,4 +87,17 @@ Images should be named using the following nomenclature and placed in the `comba
    * Examples: `_node_lbas_E-1-I_1.png`, `_node_lbas_E-1-I_cleared_2.png`
 
 ## Submarine switch assets
-WIP
+In general, submarine list assets should be 155px wide and 14px tall. The first character of the ship class text should be 34px from the left edge of the image, and the bottom of the ship class text should be right at the bottom of the image.
+
+The empty space to the right of the end of the submarine name should be retained in the image *unless* the submarine's non-Kai and Kai variants are of the same variant, such as I-13 (non-Kai and Kai both SSVs) and I-168 (non-Kai and Kai both SSs). For these the image should be cropped starting 1px right of the non-Kai'ed name.
+
+Examples: 
+
+| ![fleetcomp_shiplist_submarine_i-26.png](/mrmin123/kancolle-auto/blob/master/kancolle_auto.sikuli/combat.sikuli/fleetcomp_shiplist_submarine_i-26.png) | ![fleetcomp_shiplist_submarine_i-19-kai.png](/mrmin123/kancolle-auto/blob/master/kancolle_auto.sikuli/combat.sikuli/fleetcomp_shiplist_submarine_i-19-kai.png) | ![fleetcomp_shiplist_submarine_i-168.png](/mrmin123/kancolle-auto/blob/master/kancolle_auto.sikuli/combat.sikuli/fleetcomp_shiplist_submarine_i-168.png) |
+| :---: | :---: | :---: |
+| `fleetcomp_shiplist_submarine_i-26.png` | `fleetcomp_shiplist_submarine_i-19-kai.png` | `fleetcomp_shiplist_submarine_i-168.png` |
+| I-26 (SS) | I-19-Kai (SSV) | I-168 (non-Kai and Kai both SS; note right-crop) |
+
+Images should be named using the following nomenclature and placed in the `combat.sikuli` folder:
+* `fleetcomp_shiplist_submarine_[sub name].png`
+   * Examples: `fleetcomp_shiplist_submarine_i-26.png`, `fleetcomp_shiplist_submarine_i-19-kai.png`

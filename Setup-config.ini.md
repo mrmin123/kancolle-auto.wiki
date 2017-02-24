@@ -163,7 +163,7 @@ The config file is split up into the following six sections:
 
 **ReplaceLimit** &mdash; Specify up to which damage state submarines should be replaced, on top of the default behavior of replacing subs being repaired and subs critically damaged.
 
-* *Valid values: `0` for replacing lightly and moderately damage subs (on top of under-repair and critically damaged), `1` for replacing moderately damage subs (on top of under-repair and critically damaged)
+* *Valid values: `0` for replacing lightly and moderately damage subs (on top of under-repair and critically damaged), `1` for replacing moderately damage subs (on top of under-repair and critically damaged)*
 
 ## LBAS
 

@@ -161,6 +161,10 @@ The config file is split up into the following six sections:
 * *Valid SS values: `all`, `i-8`, `i-19`, `i-26`, `i-58`, `i-168`, `maruyu`, `ro-500`, `u-511`; multiple values should be comma-separated*
 * *Valid SSV values: `i-8-kai`, `i-13`, `i-14`, `i-19-kai`, `i-26-kai`, `i-58-kai`, `i-401`; multiple values should be comma-separated; can be used in conjunction with SS values above except for `all`*
 
+**ReplaceLimit** &mdash; Specify up to which damage state submarines should be replaced, on top of the default behavior of replacing subs being repaired and subs critically damaged.
+
+* *Valid values: `0` for replacing lightly and moderately damage subs (on top of under-repair and critically damaged), `1` for replacing moderately damage subs (on top of under-repair and critically damaged)
+
 ## LBAS
 
 **Enabled** &mdash; Define whether or not you want kancolle-auto to sortie with LBAS support. Used primarily for Events, although LBAS assets must be added for each event, map, and node.

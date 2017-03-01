@@ -161,11 +161,11 @@ The config file is split up into the following six sections:
 * *Valid SS values: `all`, `i-8`, `i-19`, `i-26`, `i-58`, `i-168`, `maruyu`, `ro-500`, `u-511`; multiple values should be comma-separated*
 * *Valid SSV values: `i-8-kai`, `i-13`, `i-14`, `i-19-kai`, `i-26-kai`, `i-58-kai`, `i-401`; multiple values should be comma-separated; can be used in conjunction with SS values above except for `all`*
 
-**ReplaceLimit** &mdash; Specify up to which damage state submarines should be replaced, on top of the default behavior of replacing subs being repaired and subs critically damaged. This is independent of `FatigueSwitch`.
+**ReplaceLimit** &mdash; Specify up to which damage state submarines should be replaced, on top of the default behavior of replacing subs being repaired and subs critically damaged. Only occurs after a repair action has been initiated (damaged subs to switch out exist). This setting is independent of `FatigueSwitch`.
 
 * *Valid values: `0` for replacing lightly and moderately damage subs (on top of under-repair and critically damaged), `1` for replacing moderately damage subs (on top of under-repair and critically damaged)*
 
-**FatigueSwitch** &mdash; Specify whether or not submarines at medium or high fatigue should also be switched out. Only occurs after a repair action has been initiated (damaged subs to switch out exist). This is independent of `ReplaceLimit`.
+**FatigueSwitch** &mdash; Specify whether or not submarines at medium or high fatigue should also be switched out. Only occurs after a repair action has been initiated (damaged subs to switch out exist). This setting is independent of `ReplaceLimit`.
 
 * *Valid values: `True` to enable switching out fatigued submarines, `False` to disable*
 

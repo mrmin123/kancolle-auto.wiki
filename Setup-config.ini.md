@@ -165,7 +165,7 @@ The config file is split up into the following six sections:
 
 * *Valid values: `0` for replacing lightly and moderately damage subs (on top of under-repair and critically damaged), `1` for replacing moderately damage subs (on top of under-repair and critically damaged)*
 
-**FatigueSwitch** &mdash; Specify whether or not submarines at medium or high fatigue should also be switched out. This is independent of `ReplaceLimit`.
+**FatigueSwitch** &mdash; Specify whether or not submarines at medium or high fatigue should also be switched out. Only occurs after a repair action has been initiated (damaged subs to switch out exist). This is independent of `ReplaceLimit`.
 
 * *Valid values: `True` to enable switching out fatigued submarines, `False` to disable*
 

@@ -143,6 +143,7 @@ LastNodePush = False
 Enabled = True
 EnabledSubs = all
 ReplaceLimit = 
+FatigueSwitch = True
 ```
 
 #### 3-2-A grind
@@ -172,6 +173,7 @@ LastNodePush: False
 Enabled = True
 EnabledSubs = all
 ReplaceLimit = 
+FatigueSwitch = True
 ```
 
 #### 1-5 Monthly

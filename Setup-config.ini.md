@@ -44,12 +44,12 @@ The config file is split up into the following six sections:
 
 **StartTime** &mdash; Define around when Schedule Sleep should start, in military time. The Schedule Sleep will start sometime in a 30 minute window after the specified time.
 
-* *Valid values: value between `0000` and `2359`
-* *Example: StartTime of `0030` means that Schedule Sleep will begin sometime between 12:30AM and 1AM.
+* *Valid values: value between `0000` and `2359`*
+* *Example: StartTime of `0030` means that Schedule Sleep will begin sometime between 12:30AM and 1AM.*
 
 **SleepLength** &mdash; Define roughly how long Schedule Sleep should last, in hours (decimals are OK). Anywhere beween 0 to 10 minutes are added randomly to the actual timer.
 
-* *Example: `3.5` means that kancolle-auto will sleep for a period of time between 3 hours and 30 minutes and 3 hours and 40 minutes
+* *Example: `3.5` means that kancolle-auto will sleep for a period of time between 3 hours and 30 minutes and 3 hours and 40 minutes*
 
 ## ScheduledStop
 **Enabled** &mdash; Define whether or not you want kancolle-auto to stop after a set number of hours, expeditions, sorties, or PvP. You will have to restart kancolle-auto manually after it stops via ScheduledStop.
@@ -80,7 +80,7 @@ The config file is split up into the following six sections:
 
 **FleetComp** &mdash; Define which saved fleet composition to use for PvP, with the first saved fleet being `1`. Please note that this field is only relevant if both PvP and Combat modules are enabled and both have different FleetComps assigned to them. To disable the fleet composition switching feature, set both FleetComp values to the same value or either one to 0.
 
-* *Valid values: `1` ~ `5`
+* *Valid values: `1` ~ `5`*
 
 ## Combat
 **Enabled** &mdash; Define whether or not you want kancolle-auto to automatically run sorties with your main fleet.
@@ -89,7 +89,7 @@ The config file is split up into the following six sections:
 
 **FleetComp** &mdash; Define which saved fleet composition to use for sorties, with the first saved fleet being `1`. Please note that this field is only relevant if both PvP and Combat modules are enabled and both have different FleetComps assigned to them. To disable the fleet composition switching feature, set both FleetComp values to the same value or either one to 0.
 
-* *Valid values: `1` ~ `5`
+* *Valid values: `1` ~ `5`*
 
 **Area** &mdash; Define which world you want to sortie to. For example, if you want to sortie to 1-5, the Area would be '1'. kancolle-auto currently supports all sorties up to 6-1, including Extra Operations, as well as Events.
 
@@ -156,10 +156,12 @@ The config file is split up into the following six sections:
 
 * *Valid values: `True` to enable SubmarineSwitch, `False` to disable*
 
-**EnabledSubs** &mdash; Specify which submarine(s) (SSs) should be included in the submarine switch rotation, delimited by commas. Submarine aircraft carriers (SSVs) can be manually added to the inclusion list, but are incompatible with `all` as it overrides all other values and defaults to SSs only.
+**EnabledSubs** &mdash; Specify which submarine(s) should be included in the submarine switch rotation, delimited by commas. Aggregate values `all`, `ss`, and `ssv` exist to help select all subs of a specific type. `all` is equivalent to specifying both `ss` and `ssv`, where `ss` is equivalent to specifying all valid SS values (see below) and `ssv` is equivalent to specifying all valid SSV values (see below).
 
-* *Valid SS values: `all`, `i-8`, `i-19`, `i-26`, `i-58`, `i-168`, `maruyu`, `ro-500`, `u-511`; multiple values should be comma-separated*
+* *Valid aggregate values: `all` (all SS and SSVs), `ss` (all SSs), `ssv` (all SSVs); multiple values should be comma-separated*
+* *Valid SS values: `i-8`, `i-19`, `i-26`, `i-58`, `i-168`, `maruyu`, `ro-500`, `u-511`; multiple values should be comma-separated*
 * *Valid SSV values: `i-8-kai`, `i-13`, `i-14`, `i-19-kai`, `i-26-kai`, `i-58-kai`, `i-401`; multiple values should be comma-separated; can be used in conjunction with SS values above except for `all`*
+* *Example: `ss, i-13, i-14` to enable sub switching for all SSs and the SSVs I-13 and I-14*
 
 **ReplaceLimit** &mdash; Specify up to which damage state submarines should be replaced, on top of the default behavior of replacing subs being repaired and subs critically damaged. Only occurs after a repair action has been initiated (damaged subs to switch out exist). This setting is independent of `FatigueSwitch`.
 

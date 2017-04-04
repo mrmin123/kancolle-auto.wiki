@@ -1,3 +1,6 @@
+#### 2017-04-03
+* Bugfix to repair module (thanks to @Aripracc)
+
 #### 2017-04-02
 * Updates to sortie-related assets (thanks to @waicool20)
 

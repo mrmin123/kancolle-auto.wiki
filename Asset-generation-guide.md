@@ -101,7 +101,7 @@ Images should be named using the following nomenclature and placed in the `comba
    * Examples: `_node_lbas_E-1-I_1.png`, `_node_lbas_E-1-I_cleared_2.png`
 
 ## Submarine switch assets
-In general, submarine list assets should be 155px wide and 14px tall. The first character of the ship class text should be 34px from the left edge of the image, and the bottom of the ship class text should be right at the bottom of the image.
+In general, submarine list assets should be 145px wide and 14px tall. The first character of the ship class text should be 30px from the left edge of the image, and the bottom of the ship class text should be right at the bottom of the image.
 
 The empty space to the right of the end of the submarine name should be retained in the image *unless* the submarine's non-Kai and Kai variants are of the same variant, such as I-13 (non-Kai and Kai both SSVs) and I-168 (non-Kai and Kai both SSs). For these the image should be cropped starting 1px right of the non-Kai'ed name.
 

@@ -13,7 +13,7 @@ You may need to install Tesseract manually if you are on a Unix environment. Nec
    * **Unix only**: Install additional packages: `apt-get install wmctrl xdotool tesseract-ocr libopencv-core2.4v5 libhighgui2.4` (or your distribution's equivalent)
 
      Make sure that you have the `tessdata` folder in the `/usr/local/share/` directory. For example, if tesseract-ocr installed to `/usr/share/`, create a symlink to it using the command `sudo ln -s /usr/share/tesseract-ocr/tessdata /usr/local/share/tessdata`
-3. Install [SikuliX 1.1.1](http://nightly.sikuli.de/) (Nightly; latest tested stable vesion is [sikulixsetup-1.1.1-20170115](https://oss.sonatype.org/content/groups/public/com/sikulix/sikulixsetup/1.1.1-SNAPSHOT/sikulixsetup-1.1.1-20170115.001619-83-forsetup.jar)) with options 1 (Pack 1) and 3 (Tesseract OCR) selected
+3. Install [SikuliX 1.1.x](http://nightly.sikuli.de/) (Nightly) **with options 1 (Pack 1) and 3 (Tesseract OCR) selected**. Selecting options 1 and 3 are important, otherwise kancolle-auto will not function!
 4. Install kancolle-auto (clone this project somewhere)
 5. [Setup kancolle-auto's config file](https://github.com/mrmin123/kancolle-auto/wiki/Setup-config.ini) ([examples](https://github.com/mrmin123/kancolle-auto/wiki/Example-configs))
 6. Run Kantai Collection in your favorite program (default: Chrome) and go to the Home screen

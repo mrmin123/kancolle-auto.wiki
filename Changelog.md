@@ -1,3 +1,10 @@
+#### 2017-09-29 ([Release 10.1](https://github.com/mrmin123/kancolle-auto/releases/tag/10.1))¡
+* Add support for UIT-25 and I-504 (thanks to @twisting2017)
+* Restore accidentally-removed combat assets
+
+#### 2017-09-22
+* Archive 2017 Summer Event assets
+
 #### 2017-09-04
 * Add support for 2017 Summer Event (thanks to @muromachi, @waicool20, @yhn147, @perryhuynh)
 * Add support for Luigi Torelli in the submarine switcher module (thanks to @waicool20)
